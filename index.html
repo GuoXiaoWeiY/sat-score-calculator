@@ -155,6 +155,17 @@
   .faq details{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;background:#fff}
   .faq summary{padding:14px 16px;font-weight:600;cursor:pointer}
   .faq details p{padding:0 16px 14px;margin:0}
+  .route-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+  .route-chip{font-size:.86rem;font-weight:600;padding:7px 12px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+  .route-chip.hard{background:#e7f7ee;border-color:#a8ddbf;color:#0a7a42}
+  .route-chip.easy{background:#fff3e0;border-color:#ffcf99;color:#a75a00}
+  .route-chip.mid{background:#eef3ff;border-color:#c4d5ff;color:#2451b8}
+  .bench-row{margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);text-align:left;font-size:.9rem;line-height:1.7}
+  .bench-row b.hit{color:var(--ok)}
+  .bench-row b.miss{color:#c2410c}
+  .whatif{margin-top:14px;padding:14px;border:1px dashed var(--brand);border-radius:10px;background:#f7faff;text-align:left}
+  .whatif button{width:auto;margin:0;padding:10px 16px;font-size:.95rem}
+  .whatif-out{margin-top:10px;font-size:.95rem;color:var(--ink);min-height:1.2em}
   footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--sub);font-size:.9rem;margin-top:40px}
   footer a{color:var(--brand);text-decoration:none;margin-right:16px}
   @media(max-width:520px){h1{font-size:1.75rem}.mods{grid-template-columns:1fr}.total{font-size:2.7rem}}
@@ -222,6 +233,12 @@
         </div>
         <p class="note" id="rangeNote"></p>
         <div class="band" id="scoreBand"></div>
+        <div class="route-row" id="routeRow" aria-live="polite"></div>
+        <div class="bench-row" id="benchRow" aria-live="polite"></div>
+        <div class="whatif">
+          <button type="button" id="whatifBtn" onclick="simulateWhatIf()">Simulate −3 mistakes in Module 1</button>
+          <div class="whatif-out" id="whatifOut">Curious what one better first module would do? Run a quick what-if.</div>
+        </div>
         <p class="note">Estimated score. Only College Board can issue an official score. <a href="/accuracy-report/" style="color:var(--brand)">See our measured accuracy report</a> — real comparison data, no unverified claims.</p>
         <button type="button" class="copy-btn" id="copyBreakdown" onclick="copyBreakdown()">Copy Breakdown for Reddit / Discord</button>
         <div class="copy-msg" id="copyMsg" role="status" aria-live="polite"></div>
@@ -515,6 +532,55 @@ function updateScoreInsights(totalScore) {
   }
   box.style.display = 'block';
 }
+// Module 1 路由提示：基于「Module 1 正确率约 75–80% 以上大概率进 Hard」的公开观察，
+// College Board 未公布固定门槛，故一律用 likely / usually / no hard cap 软措辞，绝不写死分数上限。
+function routeState(c1,total){
+  var p=c1/total;
+  if(p>=0.78) return {cls:'hard',txt:'Hard Module 2 likely unlocked'};
+  if(p<0.55)  return {cls:'easy',txt:'Likely Easy Module 2 — top scores here usually stop around 590–600'};
+  return {cls:'mid',txt:'Module 2 routing uncertain (borderline)'};
+}
+function updateRouting(rw1,m1){
+  var row=document.getElementById('routeRow');
+  if(!row) return;
+  var r=routeState(rw1,27), m=routeState(m1,22);
+  row.innerHTML='<span class="route-chip '+r.cls+'">RW · '+r.txt+'</span>'
+    +'<span class="route-chip '+m.cls+'">Math · '+m.txt+'</span>';
+}
+function updateBenchmark(rw,ma){
+  var el=document.getElementById('benchRow');
+  if(!el) return;
+  var rwHit=rw>=480, maHit=ma>=530;
+  el.innerHTML='<b>College Board college-readiness benchmarks:</b> '
+    +'Reading &amp; Writing 480 — you are <b class="'+(rwHit?'hit':'miss')+'">'+rw+' ('+(rwHit?'at/above':'below')+')</b>; '
+    +'Math 530 — you are <b class="'+(maHit?'hit':'miss')+'">'+ma+' ('+(maHit?'at/above':'below')+')</b>. '
+    +'<span style="color:var(--sub)">Both met means roughly a 75% chance of a C or higher in first-year college coursework. This is a readiness line, not an admissions cutoff.</span>';
+}
+function simulateWhatIf(){
+  var out=document.getElementById('whatifOut');
+  var rw1i=document.getElementById('rw1'), rw2i=document.getElementById('rw2');
+  var m1i=document.getElementById('m1'), m2i=document.getElementById('m2');
+  var rw1=clamp(parseInt(rw1i.value,10)||0,0,27);
+  var m1=clamp(parseInt(m1i.value,10)||0,0,22);
+  if(rw1>=27&&m1>=22){out.textContent='Module 1 is already perfect in both sections — nothing to improve here.';return;}
+  // 保存原始值，试算后还原，不改动用户已填的输入
+  var orig={rw1:rw1i.value,m1:m1i.value};
+  var nRW1=Math.min(27,rw1+3), nM1=Math.min(22,m1+3);
+  var rw2=clamp(parseInt(rw2i.value,10)||0,0,27);
+  var m2=clamp(parseInt(m2i.value,10)||0,0,22);
+  var baseRW=toScaled(rw1+rw2,54), baseM=toScaled(m1+m2,44);
+  var newRW=toScaled(nRW1+rw2,54), newM=toScaled(nM1+m2,44);
+  var dTotal=(newRW+newM)-(baseRW+baseM);
+  var rBefore=routeState(rw1,27), rAfter=routeState(nRW1,27);
+  var mBefore=routeState(m1,22), mAfter=routeState(nM1,22);
+  var routeNote=(rBefore.cls!==rAfter.cls||mBefore.cls!==mAfter.cls)
+    ? ' This could also change your Module 2 routing, which may add further upside beyond this estimate.'
+    : '';
+  out.innerHTML='<b>+3 correct in each Module 1</b> → roughly <b>'+dTotal+' points</b> more '
+    +'(RW '+baseRW+'→'+newRW+', Math '+baseM+'→'+newM+').'+routeNote
+    +' <span style="color:var(--sub)">Illustrative only — no official score is computed.</span>';
+  rw1i.value=orig.rw1; m1i.value=orig.m1;
+}
 function calculate(){
   var rw1=clamp(parseInt(document.getElementById('rw1').value,10)||0,0,27);
   var rw2=clamp(parseInt(document.getElementById('rw2').value,10)||0,0,27);
@@ -532,10 +598,15 @@ function calculate(){
   var maLo=Math.max(200,ma-40), maHi=Math.min(800,ma+40);
   var tLo=Math.max(400,total-70), tHi=Math.min(1600,total+70);
   document.getElementById('scoreBand').innerHTML='<b>Published-table comparison band:</b> RW '+rwLo+'–'+rwHi+' · Math '+maLo+'–'+maHi+' · total '+tLo+'–'+tHi+'.<br>These widths come from the largest differences we measured between published tables (RW 30, Math 40). This is not a confidence interval for your official score.';
-  lastBreakdown='Digital SAT Estimate: '+total+' (Range: '+tLo+'–'+tHi+')\n'
-    +'• RW: M1 '+rw1+'/27, M2 '+rw2+'/27 (~'+rw+')\n'
-    +'• Math: M1 '+m1+'/22, M2 '+m2+'/22 (~'+ma+')\n'
-    +'Estimated via SATCalcPro (satcalcpro.dpdns.org)';
+  updateRouting(rw1,m1);
+  updateBenchmark(rw,ma);
+  var rS=routeState(rw1,27), mS=routeState(m1,22);
+  var shortRoute=function(s){return s.cls==='hard'?'Hard M2 likely':s.cls==='easy'?'Easy M2 likely':'M2 routing ~';};
+  lastBreakdown='Digital SAT Estimate: '+total+' (RW '+rw+' / Math '+ma+')\n'
+    +'• RW: M1 '+rw1+'/27, M2 '+rw2+'/27 — '+shortRoute(rS)+'\n'
+    +'• Math: M1 '+m1+'/22, M2 '+m2+'/22 — '+shortRoute(mS)+'\n'
+    +'• Range: '+tLo+'–'+tHi+'\n'
+    +'satcalcpro.dpdns.org';
   document.getElementById('result').style.display='block';
 }
 function planTarget(){
