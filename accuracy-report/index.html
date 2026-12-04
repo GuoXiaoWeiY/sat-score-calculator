@@ -14,20 +14,94 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2213%22 fill=%22%232457d6%22/><path d=%22M32 17 9 26l23 9 23-9-23-9Zm-13 13v10c0 4 5.4 7 13 7s13-3 13-7V30l-13 5-13-5Z%22 fill=%22white%22/><path d=%22M55 27v11%22 stroke=%22white%22 stroke-width=%222.5%22 stroke-linecap=%22round%22/></svg>">
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
-    {"@type":"Article","headline":"Accuracy Report: How Close Is Our SAT Score Estimator?","datePublished":"2026-11-24","dateModified":"2026-11-24","author":{"@type":"Organization","name":"SATCalcPro"},"publisher":{"@type":"Organization","name":"SATCalcPro"},"mainEntityOfPage":"https://satcalcpro.dpdns.org/accuracy-report/","description":"A measured, source-cited comparison of SATCalcPro's raw-to-scaled estimator against two publicly published Digital SAT conversion tables."},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"Is this an official College Board accuracy study?","acceptedAnswer":{"@type":"Answer","text":"No. This is an independent comparison against two publicly published third-party conversion tables. We did not compare individual estimates with official College Board score reports, so these numbers are not a guaranteed personal error margin."}},
-      {"@type":"Question","name":"How accurate is the SATCalcPro estimator?","acceptedAnswer":{"@type":"Answer","text":"Against the published reference tables we tested, mean absolute error was 11.7 points in Reading & Writing (12 points tested) and 20 points in Math (10 points tested). Math showed a systematic under-estimate averaging 16 points."}},
-      {"@type":"Question","name":"Why can't a single conversion curve be exact?","acceptedAnswer":{"@type":"Answer","text":"The Digital SAT is adaptive. A published dual-track table shows the same number of correct answers producing scaled scores 170-200 points apart on the Hard versus Easy Module 2 path. A calculator that only sees total correct answers cannot distinguish those paths."}},
-      {"@type":"Question","name":"Do you publish the raw data and method?","acceptedAnswer":{"@type":"Answer","text":"Yes. This page lists every comparison point, the exact interpolation curve used by the calculator, both source URLs, and the date the data was retrieved. The calculation can be reproduced independently."}},
-      {"@type":"Question","name":"Can I use this estimate for college applications?","acceptedAnswer":{"@type":"Answer","text":"No. Only College Board issues official SAT scores. Use this tool to track practice-test progress, not as an official score or an admissions credential."}}
-    ]}
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Accuracy Report: How Close Is Our SAT Score Estimator?",
+      "datePublished": "2026-11-24",
+      "dateModified": "2026-12-04",
+      "author": {
+        "@type": "Organization",
+        "name": "SATCalcPro",
+        "url": "https://satcalcpro.dpdns.org/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SATCalcPro",
+        "url": "https://satcalcpro.dpdns.org/about/"
+      },
+      "mainEntityOfPage": "https://satcalcpro.dpdns.org/accuracy-report/",
+      "description": "A measured, source-cited comparison of SATCalcPro's raw-to-scaled estimator against two publicly published Digital SAT conversion tables."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is this an official College Board accuracy study?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This is an independent comparison against two publicly published third-party conversion tables. We did not compare individual estimates with official College Board score reports, so these numbers are not a guaranteed personal error margin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How accurate is the SATCalcPro estimator?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Against the published reference tables we tested, mean absolute error was 11.7 points in Reading & Writing (12 points tested) and 20 points in Math (10 points tested). Math showed a systematic under-estimate averaging 16 points."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why can't a single conversion curve be exact?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Digital SAT is adaptive. A published dual-track table shows the same number of correct answers producing scaled scores 170-200 points apart on the Hard versus Easy Module 2 path. A calculator that only sees total correct answers cannot distinguish those paths."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you publish the raw data and method?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. This page lists every comparison point, the exact interpolation curve used by the calculator, both source URLs, and the date the data was retrieved. The calculation can be reproduced independently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this estimate for college applications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Only College Board issues official SAT scores. Use this tool to track practice-test progress, not as an official score or an admissions credential."
+          }
+        }
+      ]
+    }
   ]
 }
 </script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://satcalcpro.dpdns.org/"},{"@type":"ListItem","position":2,"name":"Accuracy Report","item":"https://satcalcpro.dpdns.org/accuracy-report/"}]}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://satcalcpro.dpdns.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Accuracy Report",
+      "item": "https://satcalcpro.dpdns.org/accuracy-report/"
+    }
+  ]
+}
+</script>
 <style>
   :root{--ink:#16233b;--sub:#5b6b82;--line:#e3e9f2;--brand:#2f6df6;--brand-d:#1d4fd0;--bg:#f5f8ff;--card:#fff;--warn:#b45309;--ok:#0a9150}
   *{box-sizing:border-box}
@@ -190,6 +264,7 @@
     <p><a href="/sat-score-calculator-2026/">Digital SAT 2026 Guide</a> — format, adaptive modules, and competitive score bands.</p>
     <p><a href="/sat-target-score-calculator/">SAT Target Score Calculator</a> — work backward from a goal score to the raw counts you need.</p>
   </section>
+  <p class="eeat-note" style="margin-top:28px;padding-top:14px;border-top:1px solid #e3e9f2;font-size:13px;color:#5b6b80;">Reviewed by <a href="/about/">SATCalcPro</a> &middot; Last reviewed: December 2026. <a href="/about/">Methodology and scoring sources</a> are published openly.</p>
 </main>
 <footer>
   <div>© <span id="yr">2026</span> SAT Score Calculator. An independent estimating tool, not affiliated with College Board.</div>
