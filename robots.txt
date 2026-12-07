@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://satcalcpro.dpdns.org/sitemap.xml
+Sitemap: https://satcalcpro.com/sitemap.xml

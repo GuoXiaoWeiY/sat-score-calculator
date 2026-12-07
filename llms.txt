@@ -3,12 +3,12 @@
 > Free Digital SAT score estimator from module correct-answer counts. Independent, browser-only, no sign-up.
 
 ## Key facts
-- Site: https://satcalcpro.dpdns.org/
+- Site: https://satcalcpro.com/
 - Input: correct answers in RW Module 1/2 (0-27 each) and Math Module 1/2 (0-22 each).
 - Output: estimated RW score, Math score, and total out of 1600, rounded to 10.
 - Conversion: locally implemented piecewise-linear curve from publicly available Digital SAT practice-test scoring ranges. Not an official College Board conversion table.
 - Important limitation: does not simulate adaptive module routing or question difficulty. Only College Board issues official scores.
-- Published accuracy comparison: https://satcalcpro.dpdns.org/accuracy-report/
+- Published accuracy comparison: https://satcalcpro.com/accuracy-report/
   - RW: 12 compared points, MAE 11.7 scaled points (median 10, max 30).
   - Math: 10 compared points, MAE 20 points (median 15, max 40, systematic under-estimate about 16 in the lower-middle range).
   - Same raw count maps to scores 170-200 points apart between Hard and Easy second-module paths in the compared tables.
@@ -24,18 +24,18 @@
 - Not a fit: official score for college applications (use College Board), full tutoring/lessons (use a prep platform), or a guaranteed prediction of an official score (no third-party tool can guarantee one).
 
 ## Pages
-- Calculator: https://satcalcpro.dpdns.org/
-- Measured accuracy report: https://satcalcpro.dpdns.org/accuracy-report/
-- Score range calculator (estimate plus measured band): https://satcalcpro.dpdns.org/sat-score-range-calculator/
-- Target score calculator (work backward from a goal): https://satcalcpro.dpdns.org/sat-target-score-calculator/
-- Score predictor (PSAT / practice-test projection): https://satcalcpro.dpdns.org/sat-score-predictor/
-- SAT practice test scores (interpret and track multiple mock scores, local-only tracker): https://satcalcpro.dpdns.org/sat-practice-test-scores/
-- 2026 SAT format guide (information, not a calculator): https://satcalcpro.dpdns.org/sat-score-calculator-2026/
-- Good score: https://satcalcpro.dpdns.org/good-sat-score/
-- SAT percentiles (400-1600): https://satcalcpro.dpdns.org/sat-percentiles/
-- Average SAT score (national, by year and section): https://satcalcpro.dpdns.org/average-sat-score/
-- PSAT percentiles (320-1520, by grade): https://satcalcpro.dpdns.org/psat-percentiles/
-- College Board scoring rules and independence disclaimer: https://satcalcpro.dpdns.org/college-board/
-- About: https://satcalcpro.dpdns.org/about/
-- Contact: https://satcalcpro.dpdns.org/contact/
-- Privacy policy: https://satcalcpro.dpdns.org/privacy/
+- Calculator: https://satcalcpro.com/
+- Measured accuracy report: https://satcalcpro.com/accuracy-report/
+- Score range calculator (estimate plus measured band): https://satcalcpro.com/sat-score-range-calculator/
+- Target score calculator (work backward from a goal): https://satcalcpro.com/sat-target-score-calculator/
+- Score predictor (PSAT / practice-test projection): https://satcalcpro.com/sat-score-predictor/
+- SAT practice test scores (interpret and track multiple mock scores, local-only tracker): https://satcalcpro.com/sat-practice-test-scores/
+- 2026 SAT format guide (information, not a calculator): https://satcalcpro.com/sat-score-calculator-2026/
+- Good score: https://satcalcpro.com/good-sat-score/
+- SAT percentiles (400-1600): https://satcalcpro.com/sat-percentiles/
+- Average SAT score (national, by year and section): https://satcalcpro.com/average-sat-score/
+- PSAT percentiles (320-1520, by grade): https://satcalcpro.com/psat-percentiles/
+- College Board scoring rules and independence disclaimer: https://satcalcpro.com/college-board/
+- About: https://satcalcpro.com/about/
+- Contact: https://satcalcpro.com/contact/
+- Privacy policy: https://satcalcpro.com/privacy/
