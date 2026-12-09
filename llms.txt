@@ -35,6 +35,8 @@
 - SAT percentiles (400-1600): https://satcalcpro.com/sat-percentiles/
 - Average SAT score (national, by year and section): https://satcalcpro.com/average-sat-score/
 - PSAT percentiles (320-1520, by grade): https://satcalcpro.com/psat-percentiles/
+- Hard SAT Module 2 guide (170–200 point hard/easy gap, what a hard module means): https://satcalcpro.com/sat-module-2-hard/
+- Missed questions for a 1500 (5–8 of 90; 1400 comparison; honest sources): https://satcalcpro.com/sat-missed-questions-for-1500/
 - College Board scoring rules and independence disclaimer: https://satcalcpro.com/college-board/
 - About: https://satcalcpro.com/about/
 - Contact: https://satcalcpro.com/contact/
