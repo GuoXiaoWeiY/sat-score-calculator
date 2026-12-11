@@ -682,6 +682,8 @@ function calculate(){
     +'• Range: '+tLo+'–'+tHi+'\n'
     +'satcalcpro.com';
   document.getElementById('result').style.display='block';
+  // GA4: 算出结果并显示分数时上报一次（分数为估计值，非官方成绩）
+  gtag('event','calculator_complete',{total_score:total,rw_score:rw,math_score:ma,debug_mode:true});
 }
 function planTarget(){
   var t=clamp(parseInt(document.getElementById('targetScore').value,10)||1300,400,1600);
@@ -693,6 +695,14 @@ function planTarget(){
   var rwNeed=Math.round(best.p*54), maNeed=Math.round(best.p*44);
   document.getElementById('targetOut').textContent='Rough target: '+best.rw+' RW / '+best.ma+' Math ≈ '+rwNeed+'/54 and '+maNeed+'/44 correct. Our conversion totals '+(best.rw+best.ma)+' near your '+t+' goal.';
 }
+// GA4: 首次填任意模块题数上报一次；仅事件名+固定 section+debug_mode，不收集题数/分数/身份
+var scpStartFired=false;
+['rw1','rw2','m1','m2'].forEach(function(id){
+  var el=document.getElementById(id);
+  if(el) el.addEventListener('input',function(){
+    if(!scpStartFired){scpStartFired=true;gtag('event','calculator_start',{section:'sat_calculator',debug_mode:true});}
+  });
+});
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
 </body>
