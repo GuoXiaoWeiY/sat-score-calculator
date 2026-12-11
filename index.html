@@ -392,8 +392,8 @@
         <thead><tr><th>Section</th><th>Module 1</th><th>Module 2</th><th>Section score</th></tr></thead>
         <tbody>
           <tr><td>Reading &amp; Writing</td><td>20 / 27</td><td>18 / 27</td><td>650</td></tr>
-          <tr><td>Math</td><td>19 / 22</td><td>17 / 22</td><td>650</td></tr>
-          <tr><td><strong>Estimated total</strong></td><td colspan="2"></td><td><strong>1300</strong></td></tr>
+          <tr><td>Math</td><td>19 / 22</td><td>17 / 22</td><td>720</td></tr>
+          <tr><td><strong>Estimated total</strong></td><td colspan="2"></td><td><strong>1370</strong></td></tr>
         </tbody>
       </table>
       <p class="note">This is an illustrative example only — it is not a verified official score. Your real result depends on question difficulty and the official scoring process.</p>
@@ -683,7 +683,7 @@ function calculate(){
     +'satcalcpro.com';
   document.getElementById('result').style.display='block';
   // GA4: 算出结果并显示分数时上报一次（分数为估计值，非官方成绩）
-  gtag('event','calculator_complete',{total_score:total,rw_score:rw,math_score:ma,debug_mode:true});
+  gtag('event','calculator_complete',{total_score:total,rw_score:rw,math_score:ma});
 }
 function planTarget(){
   var t=clamp(parseInt(document.getElementById('targetScore').value,10)||1300,400,1600);
@@ -695,12 +695,12 @@ function planTarget(){
   var rwNeed=Math.round(best.p*54), maNeed=Math.round(best.p*44);
   document.getElementById('targetOut').textContent='Rough target: '+best.rw+' RW / '+best.ma+' Math ≈ '+rwNeed+'/54 and '+maNeed+'/44 correct. Our conversion totals '+(best.rw+best.ma)+' near your '+t+' goal.';
 }
-// GA4: 首次填任意模块题数上报一次；仅事件名+固定 section+debug_mode，不收集题数/分数/身份
+// GA4: 首次填任意模块题数上报一次；仅事件名+固定 section，不收集题数/分数/身份
 var scpStartFired=false;
 ['rw1','rw2','m1','m2'].forEach(function(id){
   var el=document.getElementById(id);
   if(el) el.addEventListener('input',function(){
-    if(!scpStartFired){scpStartFired=true;gtag('event','calculator_start',{section:'sat_calculator',debug_mode:true});}
+    if(!scpStartFired){scpStartFired=true;gtag('event','calculator_start',{section:'sat_calculator'});}
   });
 });
 document.getElementById('yr').textContent=new Date().getFullYear();
