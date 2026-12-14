@@ -321,6 +321,12 @@
   function clamp(n,lo,hi){return Math.min(hi,Math.max(lo,n));}
   function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v.sort(function(a,b){return a.d.localeCompare(b.d);}):[];}catch(e){return [];}}
   function save(a){try{localStorage.setItem(KEY,JSON.stringify(a));return true;}catch(e){alert("Could not save changes. Check browser storage settings.");return false;}}
+  var practiceStartFired=false;
+  function trackPracticeStart(){
+    if(practiceStartFired) return;
+    practiceStartFired=true;
+    gtag('event','practice_score_start',{section:'practice_score_tracker'});
+  }
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 
   window.addTest=function(){
@@ -388,6 +394,11 @@
   }
 
   document.getElementById('tDate').value=new Date().toISOString().slice(0,10);
+  ['tDate','tRW','tMath','tGoal'].forEach(function(id){
+    var input=document.getElementById(id);
+    input.addEventListener('input',trackPracticeStart);
+    input.addEventListener('change',trackPracticeStart);
+  });
   try{goalInput.value=localStorage.getItem(GOAL_KEY)||'';}catch(e){}
   goalInput.addEventListener('change',function(){rememberGoal();render(currentGoal());});
   render(currentGoal());
