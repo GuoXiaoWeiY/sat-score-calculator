@@ -2,7 +2,7 @@
 
 A free, no-signup Digital SAT score calculator. Enter the number of correct answers for each module and get an estimated **400–1600** score, section breakdowns, and the percentile your score falls into.
 
-**Live site: [satcalcpro.dpdns.org](https://satcalcpro.dpdns.org/)**
+**Live site: [satcalcpro.com](https://satcalcpro.com/)**
 
 ---
 
@@ -22,17 +22,17 @@ A free, no-signup Digital SAT score calculator. Enter the number of correct answ
 
 | Page | What's on it |
 |---|---|
-| [Home / calculator](https://satcalcpro.dpdns.org/) | The calculator itself, plus how scoring works |
-| [SAT Score Calculator 2026](https://satcalcpro.dpdns.org/sat-score-calculator-2026/) | 2026-specific scoring notes and estimator |
-| [College Board score tables](https://satcalcpro.dpdns.org/college-board/) | How the official conversion tables are built |
-| [What is a good SAT score?](https://satcalcpro.dpdns.org/good-sat-score/) | Benchmarks by college selectivity |
-| [SAT percentiles](https://satcalcpro.dpdns.org/sat-percentiles/) | Full 400–1600 percentile chart |
-| [Average SAT score](https://satcalcpro.dpdns.org/average-sat-score/) | National averages and recent trends |
-| [Accuracy report](https://satcalcpro.dpdns.org/accuracy-report/) | Measured MAE, source tables, and every comparison point |
-| [SAT score range calculator](https://satcalcpro.dpdns.org/sat-score-range-calculator/) | Estimate plus a measured table-to-table band |
-| [SAT target score calculator](https://satcalcpro.dpdns.org/sat-target-score-calculator/) | Work backward from a goal to rough raw scores |
-| [SAT score predictor](https://satcalcpro.dpdns.org/sat-score-predictor/) | Predict a future SAT score from your PSAT or practice test |
-| [PSAT percentiles](https://satcalcpro.dpdns.org/psat-percentiles/) | PSAT percentiles by grade (10th/11th) and National Merit cutoffs |
+| [Home / calculator](https://satcalcpro.com/) | The calculator itself, plus how scoring works |
+| [SAT Score Calculator 2026](https://satcalcpro.com/sat-score-calculator-2026/) | 2026-specific scoring notes and estimator |
+| [College Board score tables](https://satcalcpro.com/college-board/) | How the official conversion tables are built |
+| [What is a good SAT score?](https://satcalcpro.com/good-sat-score/) | Benchmarks by college selectivity |
+| [SAT percentiles](https://satcalcpro.com/sat-percentiles/) | Full 400–1600 percentile chart |
+| [Average SAT score](https://satcalcpro.com/average-sat-score/) | National averages and recent trends |
+| [Accuracy report](https://satcalcpro.com/accuracy-report/) | Measured MAE, source tables, and every comparison point |
+| [SAT score range calculator](https://satcalcpro.com/sat-score-range-calculator/) | Estimate plus a measured table-to-table band |
+| [SAT target score calculator](https://satcalcpro.com/sat-target-score-calculator/) | Work backward from a goal to rough raw scores |
+| [SAT score predictor](https://satcalcpro.com/sat-score-predictor/) | Predict a future SAT score from your PSAT or practice test |
+| [PSAT percentiles](https://satcalcpro.com/psat-percentiles/) | PSAT percentiles by grade (10th/11th) and National Merit cutoffs |
 
 ## Why we built it
 
