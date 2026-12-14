@@ -228,14 +228,16 @@
   <section class="card" aria-label="SAT practice test score tracker">
     <h2 style="margin-top:0">Practice Score Tracker</h2>
     <p class="note" style="margin-top:0">Enter the section scores reported by your practice test — not raw correct counts. Data stays in this browser only.</p>
+    <form id="practiceForm" onsubmit="event.preventDefault(); addTest();">
     <div class="mods">
       <div><label for="tDate">Test date</label><input type="date" id="tDate"></div>
       <div><label for="tRW">Reading &amp; Writing (200–800)</label><input type="number" id="tRW" min="200" max="800" step="10" required inputmode="numeric"></div>
       <div><label for="tMath">Math (200–800)</label><input type="number" id="tMath" min="200" max="800" step="10" required inputmode="numeric"></div>
       <div><label for="tGoal">Target total (optional)</label><input type="number" id="tGoal" min="400" max="1600" step="10" placeholder="1300" inputmode="numeric"></div>
     </div>
-    <button class="btn" type="button" onclick="addTest()">Add practice test</button>
+    <button class="btn" type="submit">Add practice test</button>
     <button class="btn ghost" type="button" onclick="clearTests()">Clear all</button>
+    </form>
 
     <div class="stats" id="stats" style="display:none">
       <div class="stat"><b id="sLatest">—</b><span>Latest total</span></div>
@@ -309,7 +311,13 @@
 </div>
 <script>
 (function(){
-  var KEY='satPracticeScores_v1';
+  var KEY='satPracticeScores_v1', GOAL_KEY='satPracticeGoal_v1';
+  var goalInput=document.getElementById('tGoal');
+  function currentGoal(){return !goalInput.validity || goalInput.validity.valid ? (Number(goalInput.value)||0) : 0;}
+  function rememberGoal(){
+    if(goalInput.validity && !goalInput.validity.valid) return;
+    try{if(goalInput.value) localStorage.setItem(GOAL_KEY,goalInput.value);else localStorage.removeItem(GOAL_KEY);}catch(e){}
+  }
   function clamp(n,lo,hi){return Math.min(hi,Math.max(lo,n));}
   function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v.sort(function(a,b){return a.d.localeCompare(b.d);}):[];}catch(e){return [];}}
   function save(a){try{localStorage.setItem(KEY,JSON.stringify(a));return true;}catch(e){alert("Could not save changes. Check browser storage settings.");return false;}}
@@ -322,16 +330,17 @@
     var d=document.getElementById('tDate').value||new Date().toISOString().slice(0,10);
     var rw=clamp(parseInt(document.getElementById('tRW').value,10)||0,200,800);
     var m=clamp(parseInt(document.getElementById('tMath').value,10)||0,200,800);
-    var goal=parseInt(document.getElementById('tGoal').value,10)||0;
+    var goal=currentGoal();
     var a=load();a.push({d:d,rw:rw,m:m,total:rw+m});
     if (!save(a)) return;
+    rememberGoal();
     render(goal);
     document.getElementById('tRW').value='';
     document.getElementById('tMath').value='';
     gtag('event','practice_score_saved');
   };
-  window.clearTests=function(){if(!confirm('Clear all saved practice scores?'))return;save([]);render(parseInt(document.getElementById('tGoal').value,10)||0);};
-  window.delTest=function(i){var a=load();a.splice(i,1);save(a);render(parseInt(document.getElementById('tGoal').value,10)||0);};
+  window.clearTests=function(){if(!confirm('Clear all saved practice scores?'))return;save([]);render(currentGoal());};
+  window.delTest=function(i){var a=load();a.splice(i,1);save(a);render(currentGoal());};
 
   function render(goal){
     var a=load(), n=a.length;
@@ -379,8 +388,9 @@
   }
 
   document.getElementById('tDate').value=new Date().toISOString().slice(0,10);
-  document.getElementById('tGoal').addEventListener('change',function(){render(parseInt(this.value,10)||0);});
-  render(0);
+  try{goalInput.value=localStorage.getItem(GOAL_KEY)||'';}catch(e){}
+  goalInput.addEventListener('change',function(){rememberGoal();render(currentGoal());});
+  render(currentGoal());
   document.getElementById('yr').textContent=new Date().getFullYear();
 })();
 </script>
