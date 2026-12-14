@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SAT Score Predictor – Free Digital SAT Score Estimator</title>
-<meta name="description" content="Use this free SAT score predictor to estimate a future Digital SAT score from your latest PSAT or practice-test score, study hours, and test date. Get a realistic 400–1600 planning range.">
+<title>SAT Score Predictor: Estimate a Future Score &amp; Range</title>
+<meta name="description" content="Estimate a future SAT score from your latest PSAT or Bluebook practice score and study plan. See a planning range, how the estimate works, and official College Board research limits.">
 <link rel="canonical" href="https://satcalcpro.com/sat-score-predictor/">
 <meta name="robots" content="index,follow">
-<meta property="og:title" content="SAT Score Predictor 2026 – Predict Your Future Score">
-<meta property="og:description" content="Enter your PSAT or practice-test score and study time to estimate the SAT score you can reach before test day.">
+<meta property="og:title" content="SAT Score Predictor: Estimate a Future Score &amp; Range">
+<meta property="og:description" content="Explore a rough SAT planning scenario from your PSAT or Bluebook score and study plan.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://satcalcpro.com/sat-score-predictor/">
 <meta property="og:image" content="https://satcalcpro.com/og-image.png">
@@ -30,7 +30,7 @@
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "Any",
   "url": "https://satcalcpro.com/sat-score-predictor/",
-  "description": "Free SAT score predictor. Enter your PSAT or practice-test score plus your study time to estimate the SAT score you can reach before test day.",
+  "description": "Free SAT score planning tool. Explore a rough future-score scenario from your PSAT or practice-test score and study time.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -63,7 +63,7 @@
       "name": "How accurate is an SAT score predictor?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Treat the output as a planning range, not a promise. This predictor uses a transparent model based on your starting score and total study hours, with a typical uncertainty of about plus or minus 40 points. Real results depend on how you study, test-day conditions, and the equating of your particular form. Only College Board can issue an official score."
+        "text": "Treat the output as a rough planning scenario, not a validated forecast. This site-created model has not been validated against student outcomes, and its plus or minus 40 point display is not a statistical prediction interval. Real results depend on study quality and test-day conditions. Only College Board can issue an official score."
       }
     },
     {
@@ -71,7 +71,7 @@
       "name": "Can you predict an SAT score from a PSAT score?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, approximately. The PSAT/NMSQT is scored on a 320-1520 scale and correlates closely with the SAT. This tool converts your PSAT total to a rough SAT equivalent (about a 1.05x scale adjustment) before applying the study-time projection. Most students score somewhat higher on the SAT after a year of additional schooling."
+        "text": "Approximately. The PSAT/NMSQT is scored on a 320-1520 scale. This tool rescales that value to the SAT's 400-1600 range, then applies its own unvalidated study-time scenario. Do not treat the result as an official concordance or guaranteed future score."
       }
     },
     {
@@ -79,7 +79,7 @@
       "name": "How many SAT points can I gain in a few months?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on your starting point and hours. A common range is 40-90 points for 20-30 hours of focused prep, 80-150 points for 50-90 hours, and 150-220 points for 100+ hours. Gains are usually larger from a lower starting score and noticeably smaller above 1400."
+        "text": "There is no universal points-per-hour formula. College Board observational research found higher scores among students who completed more full-length Bluebook practice tests, but those associations do not guarantee a particular student's gain. Starting score, preparation quality, and test-day conditions all matter."
       }
     },
     {
@@ -198,7 +198,7 @@
 <div class="wrap">
 <main>
   <h1>SAT Score Predictor 2026</h1>
-  <p class="lede">Where could you land on the Digital SAT if you keep studying? Enter your current PSAT or practice-test score, how many weeks you have, and your weekly study hours to get a projected score range — free, instant, no signup.</p>
+  <p class="lede">Where could you land on the Digital SAT if you keep studying? Enter a recent PSAT or full-length Bluebook practice-test score, your weeks until test day, and planned weekly study hours. The result is a rough planning scenario, not a validated forecast or official score.</p>
 
   <section class="card" aria-label="SAT score predictor tool">
     <form id="predForm" onsubmit="event.preventDefault(); predict();">
@@ -250,31 +250,32 @@
   </section>
 
   <section>
-    <p>A score calculator looks backward: it turns answers you have already gotten right into a scaled score for a test you have taken. This <b>SAT score predictor</b> looks forward instead. It starts from where you are now — a recent PSAT or full-length practice-test score — and projects where you could realistically land on test day given the study time you put in between now and then. That makes it a planning tool: use it to decide whether your goal is on track, and how much time you need to get there.</p>
+    <p>A score calculator looks backward: it turns answers you have already gotten right into a scaled score for a test you have taken. This <b>SAT score predictor</b> explores a hypothetical future scenario from your current PSAT or full-length practice-test score and planned study time. Use it as a rough planning aid alongside your timed practice-test trend, not as a reliable promise of a test-day result.</p>
 
     <h2 id="how">How this SAT score predictor works</h2>
-    <p>The model is deliberately simple and transparent, so you can understand and sanity-check the number. It has three steps:</p>
+    <p>This page uses a simple, deterministic planning model created by SATCalcPro. It has not been validated against a student-outcome dataset, and its point estimate and ±40-point band are not a statistical prediction interval. Use it to explore a study scenario, not to make admissions decisions.</p>
+    <p>The estimate has three steps:</p>
     <ol>
       <li><b>Normalize your starting score to the 400–1600 SAT scale.</b> If you entered a SAT practice-test score, it is used as-is. If you entered a PSAT score (320–1520), it is scaled up by roughly 1.05 to a SAT equivalent, because the PSAT runs on a slightly shorter scale.</li>
       <li><b>Estimate total study hours</b> as weeks remaining multiplied by hours per week. This is the single biggest lever you control.</li>
-      <li><b>Apply a point-gain curve with diminishing returns.</b> Each hour is worth more when you are starting from a lower score, and the gain flattens as you approach the top of the scale. The result is added to your starting score and shown with a typical ±40-point uncertainty band.</li>
+      <li><b>Apply a site-created point-gain curve with diminishing returns.</b> Each hour is assigned a larger modeled gain at lower starting scores. The displayed ±40-point band is fixed and has not been validated as an uncertainty interval.</li>
     </ol>
     <p>Why the diminishing-returns curve? Scoring is roughly linear through the middle of the range, so early hours buy the most points. Above about 1400, each additional 100 points requires substantially more work because you are already answering most questions correctly and the remaining errors are hard, high-value ones. Any predictor that promises the same point gain per hour at 900 and at 1500 is not being honest.</p>
 
     <h2 id="gains">How many points can you realistically gain?</h2>
-    <p>These are broad planning figures drawn from typical prep outcomes, not guarantees. Your own result will depend on study quality, consistency, and your starting point.</p>
+    <p>Research does not support one universal points-per-hour formula. In a 2025 College Board observational study of the high school class of 2025, students completing one, two, or at least three full-length Bluebook practice tests scored about 26, 46, and 61 points higher, respectively, than matched peers who completed none. These are associations, not guaranteed gains caused by practice. College Board also reports that 6–8 hours of Official SAT Practice was associated with a 90-point increase and 20 hours with 115 points in earlier research. Those results concern specific practice programs and populations, so they should not be treated as a promise for every student or as a direct calibration of this calculator. <a href="https://research.collegeboard.org/media/pdf/DigitalSATPracticeTests_052025.pdf" target="_blank" rel="noopener noreferrer">Read the 2025 Bluebook study</a> and <a href="https://satsuite.collegeboard.org/help-center/how-much-time-should-my-child-study-official-sat-practice" target="_blank" rel="noopener noreferrer">College Board’s study-time summary</a>.</p>
     <div style="overflow-x:auto">
     <table class="example-table">
-      <thead><tr><th>Total study time</th><th>Typical gain (lower start)</th><th>Typical gain (higher start)</th><th>What this looks like</th></tr></thead>
+      <thead><tr><th>Bluebook practice completed</th><th colspan="2">Observed score difference</th><th>How to interpret it</th></tr></thead>
       <tbody>
-        <tr><td>Little or none</td><td>0–20</td><td>0–10</td><td>Walking in on test day with only schoolwork behind you</td></tr>
-        <tr><td>20–30 hours</td><td>60–100</td><td>30–60</td><td>A few practice tests plus targeted review</td></tr>
-        <tr><td>50–90 hours</td><td>100–160</td><td>60–110</td><td>Structured prep over a semester</td></tr>
-        <tr><td>100+ hours</td><td>160–230</td><td>90–160</td><td>Consistent multi-month program</td></tr>
+        <tr><td>0 full-length Bluebook tests</td><td colspan="2">Comparison group</td><td>Reference group in the College Board observational study</td></tr>
+        <tr><td>1 full-length Bluebook test</td><td colspan="2">About +26 points</td><td>Associated difference versus matched students completing none</td></tr>
+        <tr><td>2 full-length Bluebook tests</td><td colspan="2">About +46 points</td><td>Associated difference versus matched students completing none</td></tr>
+        <tr><td>3 or more full-length Bluebook tests</td><td colspan="2">About +61 points</td><td>Associated difference versus matched students completing none</td></tr>
       </tbody>
     </table>
     </div>
-    <p>Notice how much the starting point matters. A student at 950 working 80 hours might realistically reach 1100–1150, while a student at 1450 putting in the same 80 hours might reach 1510–1540. Neither is a weaker effort — the scale simply gets harder to move near the top. This is also why a single national "average score" is a poor planning target; compare yourself against the <a href="/sat-percentiles/" style="color:var(--brand)">percentile for your specific score</a> instead.</p>
+    <p>The study reports that associations were larger for students with lower prior PSAT scores, though the estimates are not causal. This is also why a single national "average score" is a poor planning target; compare yourself against the <a href="/sat-percentiles/" style="color:var(--brand)">percentile for your specific score</a> instead.</p>
 
     <h2>PSAT to SAT score prediction</h2>
     <p>The PSAT/NMSQT and PSAT 10 are scored on a 320–1520 scale and are the earliest reliable signal of where you stand. For planning, a rough SAT equivalent is about 1.05 times your PSAT total. The table below gives a sense of the mapping before study time is factored in.</p>
@@ -308,9 +309,9 @@
 
     <h2 id="faq">Frequently asked questions</h2>
     <div class="faq">
-      <details open><summary>How accurate is an SAT score predictor?</summary><p>Treat the output as a planning range, not a promise. This predictor uses a transparent model based on your starting score and total study hours, with a typical uncertainty of about ±40 points. Real results depend on how you study, test-day conditions, and the equating of your particular form. Only College Board can issue an official score.</p></details>
-      <details><summary>Can you predict an SAT score from a PSAT score?</summary><p>Yes, approximately. The PSAT/NMSQT is scored on a 320–1520 scale and correlates closely with the SAT. This tool converts your PSAT total to a rough SAT equivalent (about a 1.05× scale adjustment) before applying the study-time projection. Most students score somewhat higher on the SAT after a year of additional schooling.</p></details>
-      <details><summary>How many SAT points can I gain in a few months?</summary><p>It depends on your starting point and hours. A common range is 40–90 points for 20–30 hours of focused prep, 80–150 points for 50–90 hours, and 150–220 points for 100+ hours. Gains are usually larger from a lower starting score and noticeably smaller above 1400.</p></details>
+      <details open><summary>How accurate is an SAT score predictor?</summary><p>Treat the output as a rough planning scenario, not a validated forecast. This site-created model has not been validated against student outcomes, and its ±40-point display is not a statistical prediction interval. Real results depend on study quality and test-day conditions. Only College Board can issue an official score.</p></details>
+      <details><summary>Can you predict an SAT score from a PSAT score?</summary><p>Approximately. The PSAT/NMSQT is scored on a 320–1520 scale. This tool rescales that value to the SAT's 400–1600 range, then applies its own unvalidated study-time scenario. Do not treat the result as an official concordance or guaranteed future score.</p></details>
+      <details><summary>How many SAT points can I gain in a few months?</summary><p>There is no universal points-per-hour formula. College Board observational research found higher scores among students who completed more full-length Bluebook practice tests, but those associations do not guarantee a particular student's gain. Starting score, preparation quality, and test-day conditions all matter.</p></details>
       <details><summary>What is the difference between a predictor and a score calculator?</summary><p>A score calculator converts answers you have already gotten right into a scaled score for a test you have taken. A score predictor projects the score you could reach on a future test from your current level plus planned study time. Use the <a href="/" style="color:var(--brand)">calculator after a practice test</a>, and this predictor when planning your prep.</p></details>
       <details><summary>Does the Digital SAT predict differently than the old SAT?</summary><p>The score scale is the same 400–1600, but the Digital SAT is module-adaptive and shorter. Use a full-length Bluebook practice test as your starting score when possible; its adaptive routing makes it a better predictor than paper tests or unofficial prep-book tests.</p></details>
       <details><summary>Which practice-test score should I enter?</summary><p>Use your most recent full-length practice test under timed conditions, ideally in Bluebook. If you have several dated attempts, enter an average of your last two so a single bad day does not skew the projection.</p></details>
@@ -327,7 +328,7 @@
   <section>
     <p><a href="/" style="color:var(--brand)">← Back to the main SAT Score Calculator</a></p>
   </section>
-  <p class="eeat-note" style="margin-top:28px;padding-top:14px;border-top:1px solid #e3e9f2;font-size:13px;color:#5b6b80;">Reviewed by <a href="/about/">SATCalcPro</a> &middot; Last reviewed: December 2026. <a href="/about/">Methodology and scoring sources</a> are published openly.</p>
+  <p class="eeat-note" style="margin-top:28px;padding-top:14px;border-top:1px solid #e3e9f2;font-size:13px;color:#5b6b80;">Methodology reviewed by <a href="/about/">SATCalcPro</a> &middot; Last reviewed: December 14, 2026. This tool uses an unvalidated planning model and is not affiliated with College Board. <a href="/about/">Methodology and scoring sources</a> are published openly.</p>
 </main>
 <footer>
     <div>© <span id="yr">2026</span> SAT Score Calculator. An independent estimating tool, not affiliated with College Board.</div>
