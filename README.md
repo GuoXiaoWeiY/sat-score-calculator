@@ -16,7 +16,7 @@ A free, no-signup Digital SAT score calculator. Enter the number of correct answ
 - **Score range calculator** — shows a band around the estimate, derived from measured table-to-table differences, instead of a false-precision single number.
 - **Target score calculator** — works backward from a goal to rough correct-answer requirements under a stated equal-difficulty assumption.
 - **PSAT percentiles by grade** — PSAT scores are interpreted within your grade (320–1520 scale), with National Merit Selection Index cutoffs explained.
-- **No account required** — every calculation runs in your browser. Answer counts and estimated scores are not uploaded or stored. Basic traffic and calculator-interaction analytics help us understand site usage without sending your answers or scores.
+- **No account required** — calculations run in your browser, and calculator answers are not uploaded. The optional practice-test tracker saves attempts in this browser on this device. Basic traffic and calculator-interaction analytics do not receive your answers or calculated scores.
 
 ## Pages
 
