@@ -242,6 +242,8 @@
       <div><label for="tRW">Reading &amp; Writing (200–800)</label><input type="number" id="tRW" min="200" max="800" step="10" required inputmode="numeric"></div>
       <div><label for="tMath">Math (200–800)</label><input type="number" id="tMath" min="200" max="800" step="10" required inputmode="numeric"></div>
       <div><label for="tGoal">Target total (optional)</label><input type="number" id="tGoal" min="400" max="1600" step="10" placeholder="1300" inputmode="numeric"></div>
+      <div><label for="tName">Test name (optional)</label><input type="text" id="tName" maxlength="60" placeholder="Bluebook Practice Test 1"></div>
+      <div><label for="tCondition">Conditions (optional)</label><select id="tCondition"><option value="">Choose conditions</option><option>Timed, uninterrupted</option><option>Timed, interrupted</option><option>Untimed</option></select></div>
     </div>
     <button class="btn" type="submit">Add practice test</button>
     <button class="btn ghost" type="button" onclick="clearTests()">Clear all</button>
@@ -257,7 +259,7 @@
     </div>
     <svg class="chart" id="chart" viewBox="0 0 720 170" role="img" aria-label="Line chart of your practice test total scores"></svg>
     <div class="table-wrap" id="tableWrap" style="display:none">
-      <table><thead><tr><th>Date</th><th>Reading &amp; Writing</th><th>Math</th><th>Total</th><th>Change</th><th></th></tr></thead><tbody id="tbody"></tbody></table>
+      <table><thead><tr><th>Date</th><th>Test</th><th>Conditions</th><th>Reading &amp; Writing</th><th>Math</th><th>Total</th><th>Change</th><th></th></tr></thead><tbody id="tbody"></tbody></table>
     </div>
     <p class="empty" id="emptyMsg">No scores logged yet. Add two or more tests to see a trend.</p>
     <p class="note">This tracker records scores; it does not convert answers or predict a future score. Only College Board issues official SAT scores.</p>
@@ -346,12 +348,16 @@
     var rw=clamp(parseInt(document.getElementById('tRW').value,10)||0,200,800);
     var m=clamp(parseInt(document.getElementById('tMath').value,10)||0,200,800);
     var goal=currentGoal();
-    var a=load();a.push({d:d,rw:rw,m:m,total:rw+m});
+    var name=(document.getElementById('tName').value||'').trim().slice(0,60);
+    var condition=document.getElementById('tCondition').value||'';
+    var a=load();a.push({d:d,rw:rw,m:m,total:rw+m,name:name,condition:condition});
     if (!save(a)) return;
     rememberGoal();
     render(goal);
     document.getElementById('tRW').value='';
     document.getElementById('tMath').value='';
+    document.getElementById('tName').value='';
+    document.getElementById('tCondition').value='';
     gtag('event','practice_score_saved');
   };
   window.clearTests=function(){if(!confirm('Clear all saved practice scores?'))return;save([]);render(currentGoal());};
@@ -379,7 +385,7 @@
       var diff=i?totals[i]-totals[i-1]:0;
       var cls=diff>0?'up':(diff<0?'down':'');
       var sign=diff>0?'+':'';
-      rows+='<tr><td>'+esc(a[i].d)+'</td><td>'+a[i].rw+'</td><td>'+a[i].m+'</td><td><b>'+a[i].total+'</b></td><td class="'+cls+'">'+(i?(sign+diff):'—')+'</td><td><a href="#" onclick="delTest('+i+');return false" aria-label="Delete">✕</a></td></tr>';
+      rows+='<tr><td>'+esc(a[i].d)+'</td><td>'+esc(a[i].name||'—')+'</td><td>'+esc(a[i].condition||'—')+'</td><td>'+a[i].rw+'</td><td>'+a[i].m+'</td><td><b>'+a[i].total+'</b></td><td class="'+cls+'">'+(i?(sign+diff):'—')+'</td><td><a href="#" onclick="delTest('+i+');return false" aria-label="Delete">✕</a></td></tr>';
     }
     document.getElementById('tbody').innerHTML=rows;
 
@@ -405,7 +411,7 @@
   }
 
   document.getElementById('tDate').value=new Date().toISOString().slice(0,10);
-  ['tDate','tRW','tMath','tGoal'].forEach(function(id){
+  ['tDate','tRW','tMath','tGoal','tName','tCondition'].forEach(function(id){
     var input=document.getElementById(id);
     input.addEventListener('input',trackPracticeStart);
     input.addEventListener('change',trackPracticeStart);
