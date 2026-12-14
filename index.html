@@ -277,24 +277,24 @@
         <button type="button" onclick="applyPreset(20,18,16,15)">1300 Solid</button>
         <button type="button" onclick="applyPreset(12,22,10,20)">Hard vs. Easy Trap</button>
       </div>
-      <form id="calcForm" onsubmit="return false;">
+      <form id="calcForm" onsubmit="event.preventDefault(); calculate();">
         <fieldset>
           <legend>Reading &amp; Writing</legend>
           <p class="note" style="margin-top:0">Enter the number of questions you got right in each module (0–27).</p>
           <div class="mods">
-            <div><label for="rw1">Module 1 correct</label><input type="number" id="rw1" min="0" max="27" value="18" inputmode="numeric"></div>
-            <div><label for="rw2">Module 2 correct</label><input type="number" id="rw2" min="0" max="27" value="19" inputmode="numeric"></div>
+            <div><label for="rw1">Module 1 correct</label><input type="number" id="rw1" min="0" max="27" value="18" inputmode="numeric" required></div>
+            <div><label for="rw2">Module 2 correct</label><input type="number" id="rw2" min="0" max="27" value="19" inputmode="numeric" required></div>
           </div>
         </fieldset>
         <fieldset>
           <legend>Math</legend>
           <p class="note" style="margin-top:0">Enter the number of questions you got right in each module (0–22).</p>
           <div class="mods">
-            <div><label for="m1">Module 1 correct</label><input type="number" id="m1" min="0" max="22" value="15" inputmode="numeric"></div>
-            <div><label for="m2">Module 2 correct</label><input type="number" id="m2" min="0" max="22" value="16" inputmode="numeric"></div>
+            <div><label for="m1">Module 1 correct</label><input type="number" id="m1" min="0" max="22" value="15" inputmode="numeric" required></div>
+            <div><label for="m2">Module 2 correct</label><input type="number" id="m2" min="0" max="22" value="16" inputmode="numeric" required></div>
           </div>
         </fieldset>
-        <button type="button" onclick="calculate()">Calculate My Score</button>
+        <button type="submit">Calculate My Score</button>
       </form>
 
       <div class="result" id="result" role="status" aria-live="polite">
@@ -571,6 +571,7 @@ function toScaled(correct,total){
 // 最近一次算分结果，供复制成绩单使用
 var lastBreakdown=null;
 function applyPreset(rw1,rw2,m1,m2){
+  moduleEdited=false;
   document.getElementById('rw1').value=rw1;
   document.getElementById('rw2').value=rw2;
   document.getElementById('m1').value=m1;
@@ -658,6 +659,9 @@ function simulateWhatIf(){
   rw1i.value=orig.rw1; m1i.value=orig.m1;
 }
 function calculate(){
+  if(!document.getElementById('calcForm').reportValidity()) return;
+  document.getElementById('whatifOut').textContent='';
+  document.getElementById('copyMsg').textContent='';
   var rw1=clamp(parseInt(document.getElementById('rw1').value,10)||0,0,27);
   var rw2=clamp(parseInt(document.getElementById('rw2').value,10)||0,0,27);
   var m1=clamp(parseInt(document.getElementById('m1').value,10)||0,0,22);
@@ -686,6 +690,10 @@ function calculate(){
   document.getElementById('result').style.display='block';
   // GA4: 算出结果并显示分数时上报一次（分数为估计值，非官方成绩）
   gtag('event','calculator_complete');
+  if(moduleEdited && !editedResultRecorded){
+    editedResultRecorded=true;
+    gtag('event','calculator_edited_complete');
+  }
 }
 function planTarget(){
   var t=clamp(parseInt(document.getElementById('targetScore').value,10)||1300,400,1600);
@@ -698,10 +706,12 @@ function planTarget(){
   document.getElementById('targetOut').textContent='Rough target: '+best.rw+' RW / '+best.ma+' Math ≈ '+rwNeed+'/54 and '+maNeed+'/44 correct. Our conversion totals '+(best.rw+best.ma)+' near your '+t+' goal.';
 }
 // GA4: 首次填任意模块题数上报一次；仅事件名+固定 section，不收集题数/分数/身份
-var scpStartFired=false;
+var scpStartFired=false, moduleEdited=false, editedResultRecorded=false;
 ['rw1','rw2','m1','m2'].forEach(function(id){
   var el=document.getElementById(id);
   if(el) el.addEventListener('input',function(){
+    moduleEdited=true;
+    document.getElementById('result').style.display='none';
     if(!scpStartFired){scpStartFired=true;gtag('event','calculator_start',{section:'sat_calculator'});}
   });
 });
