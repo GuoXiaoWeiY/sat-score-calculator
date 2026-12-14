@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SAT Practice Test Score Tracker: Log &amp; Compare Results</title>
-<meta name="description" content="Track Digital SAT practice test scores with a free private tracker. Log Reading and Writing and Math results, compare attempts, and see your score trend.">
+<meta name="description" content="Track SAT practice scores against your target. Log Bluebook Reading and Writing and Math scores, compare attempts, and see your trend in a free private tracker.">
 <link rel="canonical" href="https://satcalcpro.com/sat-practice-test-scores/">
 <meta name="robots" content="index,follow">
 <meta property="og:title" content="SAT Practice Test Score Tracker">
-<meta property="og:description" content="A free tracker for Digital SAT practice test scores. See your trend, score range, and stronger section — and learn what a mock score actually tells you.">
+<meta property="og:description" content="Track Bluebook practice scores against a target. See your trend, score range, and stronger section in a free private SAT tracker.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://satcalcpro.com/sat-practice-test-scores/">
 <meta property="og:image" content="https://satcalcpro.com/og-image.png">
@@ -30,7 +30,7 @@
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "Any",
   "url": "https://satcalcpro.com/sat-practice-test-scores/",
-  "description": "Free tool to log Digital SAT practice test scores, see your score trend and section balance, and understand what mock exam results mean.",
+  "description": "Free tool to log Digital SAT practice scores against a target, see your score trend and section balance, and understand what mock exam results mean.",
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -50,7 +50,7 @@
     "name": "SATCalcPro",
     "url": "https://satcalcpro.com/about/"
   },
-  "dateModified": "2026-12-04"
+  "dateModified": "2026-12-15"
 }
 </script>
 <script type="application/ld+json">
@@ -119,7 +119,15 @@
       "name": "What is the difference between a practice test score and a predicted SAT score?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A practice test score is the result of a test you already took. A predicted score is a forward-looking estimate based on your current level and planned study time. Use a score calculator to convert answers into a scaled score, this tracker to interpret several past scores, and a score predictor to plan where you could land on test day."
+        "text": "A practice test score is the result of a test you already took. A predicted score is a forward-looking estimate based on your current level and planned study time. Use a score calculator to convert answers into a scaled score, this tracker to compare past scores with your target, and a score predictor to plan where you could land on test day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I track SAT practice test scores against a target?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Enter an optional target total when you log a practice test. The tracker shows whether your latest score met the target or how many points remain, and marks the target on the chart. Your scores stay in this browser."
       }
     }
   ],
@@ -133,7 +141,7 @@
     "name": "SATCalcPro",
     "url": "https://satcalcpro.com/about/"
   },
-  "dateModified": "2026-12-04"
+  "dateModified": "2026-12-15"
 }
 </script>
 <script type="application/ld+json">
@@ -164,7 +172,7 @@
     "name": "SATCalcPro",
     "url": "https://satcalcpro.com/about/"
   },
-  "dateModified": "2026-12-04"
+  "dateModified": "2026-12-15"
 }
 </script>
 <style>
@@ -220,14 +228,14 @@
 <header class="site"><div class="wrap"><a href="/" class="brand">SAT Score <span>Calculator</span></a><nav class="site-nav"><a href="/">Calculator</a><a href="/sat-score-predictor/">Predictor</a><a href="/sat-practice-test-scores/">Practice Scores</a><a href="/raw-score-conversion-chart-2026/">Conversion Chart</a><a href="/sat-percentiles/">Percentiles</a><a href="/good-sat-score/">Good Score</a><a href="/accuracy-report/">Accuracy</a></nav></div></header>
 <div class="wrap">
 <main>
-  <h1>SAT Practice Test Scores: What They Actually Tell You</h1>
-  <p class="lede">Finished a Bluebook test? <a href="https://mypractice.collegeboard.org/login">View your scores in College Board’s My Practice</a>. Then enter both section scores below to track your progress in this browser.</p>
+  <h1>Track SAT Practice Test Scores Against Your Goal</h1>
+  <p class="lede">Finished a Bluebook test? <a href="https://mypractice.collegeboard.org/login">View your scores in College Board’s My Practice</a>. Enter both section scores and an optional target total to track your progress in this browser.</p>
 
   <div class="callout"><p><b>Which tool do I need?</b> Use the <a href="/">SAT score calculator</a> to turn answers you already got right into a scaled score. Use this page to interpret scores you have <i>already earned</i> across several tests. Use the <a href="/sat-score-predictor/">SAT score predictor</a> to project where you could land on test day. They answer three different questions.</p></div>
 
   <section class="card" aria-label="SAT practice test score tracker">
     <h2 style="margin-top:0">Practice Score Tracker</h2>
-    <p class="note" style="margin-top:0">Enter the section scores reported by your practice test — not raw correct counts. Data stays in this browser only.</p>
+    <p class="note" style="margin-top:0">Enter the section scores reported by your practice test — not raw correct counts. Add a target total to see your gap and goal line. Data stays in this browser only.</p>
     <form id="practiceForm" onsubmit="event.preventDefault(); addTest();">
     <div class="mods">
       <div><label for="tDate">Test date</label><input type="date" id="tDate"></div>
@@ -293,6 +301,7 @@
       <details><summary>Why did my practice test score drop even though I studied?</summary><p>A single drop is usually noise, not regression. Check the conditions first: was it timed, were you rested, did you use the same test format? Then look at the section split — a lower Reading and Writing score with a rising Math score is progress with normal variation, not a setback. Judge the trend across at least three attempts.</p></details>
       <details><summary>Are Bluebook practice tests harder than the real SAT?</summary><p>Bluebook tests are built by College Board from the same digital testing framework, and many students find their official score lands close to a recent practice score. Some students report the real test feeling slightly different in pacing and pressure. Treat Bluebook scores as the best available estimate, then leave a small buffer in your target.</p></details>
       <details><summary>What is the difference between a practice test score and a predicted SAT score?</summary><p>A practice test score is the result of a test you already took. A predicted score is a forward-looking estimate based on your current level and planned study time. Use a score calculator to convert answers into a scaled score, this tracker to interpret several past scores, and a score predictor to plan where you could land on test day.</p></details>
+      <details><summary>Can I track SAT practice test scores against a target?</summary><p>Yes. Enter an optional target total when you log a practice test. The tracker shows whether your latest score met the target or how many points remain, and marks the target on the chart. Your scores stay in this browser.</p></details>
     </div>
 
     <section style="margin-top:34px">
@@ -375,7 +384,9 @@
     document.getElementById('tbody').innerHTML=rows;
 
     var W=720,H=170,pad=28;
-    var minV=Math.max(400,Math.floor((lo-30)/50)*50), maxV=Math.min(1600,Math.ceil((hi+30)/50)*50);
+    var chartLo=goal>=400&&goal<=1600?Math.min(lo,goal):lo;
+    var chartHi=goal>=400&&goal<=1600?Math.max(hi,goal):hi;
+    var minV=Math.max(400,Math.floor((chartLo-30)/50)*50), maxV=Math.min(1600,Math.ceil((chartHi+30)/50)*50);
     if(maxV-minV<100){maxV=Math.min(1600,minV+100);}
     var x=function(i){return n===1?W/2:pad+i*(W-2*pad)/(n-1);};
     var y=function(v){return H-pad-(v-minV)/(maxV-minV)*(H-2*pad);};
