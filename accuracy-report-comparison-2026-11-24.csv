@@ -1,0 +1,23 @@
+section,raw_correct,section_raw_max,reference_scaled_score,satcalcpro_estimate,error_estimate_minus_reference,absolute_error,reference_source_url,reference_retrieved_date
+Reading and Writing,0,54,200,200,0,0,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,5,54,280,260,-20,20,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,10,54,360,330,-30,30,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,15,54,410,390,-20,20,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,20,54,460,450,-10,10,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,25,54,510,510,0,0,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,30,54,560,560,0,0,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,35,54,610,620,10,10,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,40,54,660,670,10,10,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,45,54,710,730,20,20,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,50,54,760,780,20,20,https://freesatcalculator.com/,2026-11-24
+Reading and Writing,54,54,800,800,0,0,https://freesatcalculator.com/,2026-11-24
+Math,0,44,200,200,0,0,https://freesatcalculator.com/,2026-11-24
+Math,5,44,320,280,-40,40,https://freesatcalculator.com/,2026-11-24
+Math,10,44,400,360,-40,40,https://freesatcalculator.com/,2026-11-24
+Math,15,44,470,430,-40,40,https://freesatcalculator.com/,2026-11-24
+Math,20,44,530,500,-30,30,https://freesatcalculator.com/,2026-11-24
+Math,25,44,590,570,-20,20,https://freesatcalculator.com/,2026-11-24
+Math,30,44,650,640,-10,10,https://freesatcalculator.com/,2026-11-24
+Math,35,44,700,710,10,10,https://freesatcalculator.com/,2026-11-24
+Math,40,44,760,770,10,10,https://freesatcalculator.com/,2026-11-24
+Math,44,44,800,800,0,0,https://freesatcalculator.com/,2026-11-24
