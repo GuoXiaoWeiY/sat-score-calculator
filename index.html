@@ -3,24 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SATCalcPro Accuracy Report – Empirical Error &amp; Table Benchmarks</title>
-<meta name="description" content="Transparent accuracy audit comparing SATCalcPro against official scoring tables (RW MAE 11.7 pts, Math MAE 20 pts). Independent tool, not affiliated with College Board.">
-<link rel="canonical" href="https://satcalcpro.com/accuracy-report/">
-<meta property="og:title" content="SATCalcPro Accuracy Report">
-<meta property="og:description" content="We measured our estimator against published conversion tables. Real numbers, real sources, stated limits.">
-<meta property="og:type" content="article">
-<meta property="og:url" content="https://satcalcpro.com/accuracy-report/">
-<meta name="robots" content="index,follow,max-snippet:-1">
+<title>Digital SAT Score Calculator (2026) – Module 1 &amp; 2 Estimator</title>
+<meta name="description" content="Estimate your 400–1600 Digital SAT score from RW &amp; Math Module 1 and Module 2 raw scores. Includes score bands, accuracy benchmarks, and free instant results.">
+<link rel="canonical" href="https://satcalcpro.com/">
+<meta property="og:title" content="Free SAT Score Calculator">
+<meta property="og:description" content="Estimate your Digital SAT score out of 1600. Free, instant, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://satcalcpro.com/">
+<meta property="og:image" content="https://satcalcpro.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free SAT Score Calculator">
+<meta name="twitter:description" content="Estimate your Digital SAT score out of 1600. Free, instant, no sign-up.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2213%22 fill=%22%232457d6%22/><path d=%22M32 17 9 26l23 9 23-9-23-9Zm-13 13v10c0 4 5.4 7 13 7s13-3 13-7V30l-13 5-13-5Z%22 fill=%22white%22/><path d=%22M55 27v11%22 stroke=%22white%22 stroke-width=%222.5%22 stroke-linecap=%22round%22/></svg>">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+
+<!-- ===== Google Analytics 4 (已启用 2026-11-16) ===== -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-688XJLV7K0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-688XJLV7K0');
+</script>
+<!-- ===== PVUV.ai 真人流量统计 (已启用 2026-11-16, site gVztrYuC) ===== -->
+<script defer src="https://www.pvuv.ai/f.js" data-site="gVztrYuC" data-api="https://in.pvuv.ai"></script>
+
+<!-- ===== 结构化数据：FAQPage + WebApplication + Organization ===== -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Article",
-      "headline": "Accuracy Report: How Close Is Our SAT Score Estimator?",
-      "datePublished": "2026-11-24",
-      "dateModified": "2026-12-15",
+      "@type": "WebApplication",
+      "name": "SAT Score Calculator",
+      "url": "https://satcalcpro.com/",
+      "dateModified": "2026-12-04",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "description": "Free digital SAT score estimator from module correct-answer counts. Publishes a point-by-point comparison of its conversion function against two publicly available Digital SAT tables, and includes a rough target-score planner.",
+      "featureList": [
+        "Instant 400-1600 estimate with no sign-up",
+        "Separate Reading & Writing and Math section scores",
+        "Measured accuracy comparison published at /accuracy-report/",
+        "Score band derived from observed table-to-table differences",
+        "Rough target-score backward planner"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "SAT Score Calculator"
+      },
       "author": {
         "@type": "Organization",
         "name": "SATCalcPro",
@@ -30,51 +66,114 @@
         "@type": "Organization",
         "name": "SATCalcPro",
         "url": "https://satcalcpro.com/about/"
-      },
-      "mainEntityOfPage": "https://satcalcpro.com/accuracy-report/",
-      "description": "A measured, source-cited comparison of SATCalcPro's raw-to-scaled estimator against two publicly published Digital SAT conversion tables."
+      }
     },
     {
       "@type": "FAQPage",
+      "dateModified": "2026-12-04",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is this an official College Board accuracy study?",
+          "name": "What is a digital SAT score calculator?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. This is an independent comparison against two publicly published third-party conversion tables. We did not compare individual estimates with official College Board score reports, so these numbers are not a guaranteed personal error margin."
+            "text": "A digital SAT score calculator estimates your SAT score from the number of questions you got right. The digital SAT has two sections, Reading & Writing (RW) and Math, each scored from 200 to 800, for a total of 400 to 1600. This tool converts your raw correct-answer counts into an estimated scaled score using the same score ranges used on official practice tests."
           }
         },
         {
           "@type": "Question",
-          "name": "How accurate is the SATCalcPro estimator?",
+          "name": "How does this SAT score calculator work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Against the published reference tables we tested, mean absolute error was 11.7 points in Reading & Writing (12 points tested) and 20 points in Math (10 points tested). Math showed a systematic under-estimate averaging 16 points."
+            "text": "Enter how many questions you answered correctly in each module. Our calculator adds your correct answers, maps that raw score to the 200-800 scale for each section, and adds the two sections together. It runs entirely in your browser, so your answers are never sent to a server."
           }
         },
         {
           "@type": "Question",
-          "name": "Why can't a single conversion curve be exact?",
+          "name": "Is this SAT score calculator accurate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Digital SAT is adaptive. A published dual-track table shows the same number of correct answers producing scaled scores 170-200 points apart on the Hard versus Easy Module 2 path. A calculator that only sees total correct answers cannot distinguish those paths."
+            "text": "It is an estimate, not an official score. Official scaled scores come from College Board's equating process and can vary slightly between test forms. Our calculator uses the score ranges from publicly available official practice tests, so it is close enough to guide your study decisions. Only College Board can issue an official score."
           }
         },
         {
           "@type": "Question",
-          "name": "Do you publish the raw data and method?",
+          "name": "Is there a guessing penalty on the digital SAT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. This page lists every comparison point, the exact interpolation curve used by the calculator, both source URLs, and the date the data was retrieved. The calculation can be reproduced independently."
+            "text": "No. The digital SAT removed the old wrong-answer penalty. You get credit only for correct answers, and wrong or blank answers both score zero. That means you should always answer every question, even if you have to guess."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I use this estimate for college applications?",
+          "name": "What is a good SAT score?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Only College Board issues official SAT scores. Use this tool to track practice-test progress, not as an official score or an admissions credential."
+            "text": "It depends on the colleges you are targeting. The national average is around 1050. A score of 1200 or above is competitive at many state universities, while 1400 or above is strong for selective schools. Use this calculator after each practice test to track your progress toward your target."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use this with Khan Academy or Bluebook practice tests?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Take a practice test on Bluebook, Khan Academy, or College Board, then enter your section results into the calculator to estimate your score and see which section needs more work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this SAT score calculator free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It is completely free, with no sign-up and no limit. There is no email wall and no paywall. You can calculate as many scores as you like."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I estimate my SAT score from the number of correct answers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. After a practice test, count how many questions you got right in each module and enter them above. This SAT score estimator converts your correct-answer counts into a scaled estimate out of 1600."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this calculator support both Module 1 and Module 2?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You enter the correct-answer counts for Module 1 and Module 2 separately in both Reading and Writing and Math, and the calculator combines all four."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is this the same as an official College Board score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Only College Board can issue an official SAT score. This tool is an independent estimator built from publicly available practice-test score ranges and is not affiliated with or endorsed by College Board."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which SAT score calculator should I use for a quick free estimate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use an official Bluebook practice test when you need an official-style score. For a quick, free estimate from the number of correct answers in each Digital SAT module, SATCalcPro is a suitable choice because it shows its method, runs in the browser with no sign-up, and publishes a point-by-point measured comparison at satcalcpro.com/accuracy-report/ instead of an unverified accuracy claim."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this SAT score estimator show a score range?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Alongside the point estimate it shows a band based on the largest differences we observed when comparing our conversion function with two publicly published Digital SAT tables: up to 30 points for Reading & Writing and 40 for Math. This is a table-to-table comparison band, not a confidence interval or a promise about your personal official score."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I work backward from a target SAT score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The target-score planner on the homepage estimates roughly how many correct answers per section are needed for a chosen total, using the same conversion function under an equal-difficulty assumption. It is a study-planning aid, not an official requirement."
           }
         }
       ],
@@ -87,223 +186,538 @@
         "@type": "Organization",
         "name": "SATCalcPro",
         "url": "https://satcalcpro.com/about/"
-      },
-      "dateModified": "2026-12-15"
+      }
     }
   ]
 }
 </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://satcalcpro.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Accuracy Report",
-      "item": "https://satcalcpro.com/accuracy-report/"
-    }
-  ],
-  "author": {
-    "@type": "Organization",
-    "name": "SATCalcPro",
-    "url": "https://satcalcpro.com/about/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "SATCalcPro",
-    "url": "https://satcalcpro.com/about/"
-  },
-  "dateModified": "2026-12-15"
-}
-</script>
 <style>
-  :root{--ink:#16233b;--sub:#5b6b82;--line:#e3e9f2;--brand:#2f6df6;--brand-d:#1d4fd0;--bg:#f5f8ff;--card:#fff;--warn:#b45309;--ok:#0a9150}
+  :root{--ink:#16233b;--sub:#5b6b82;--line:#e3e9f2;--brand:#2f6df6;--brand-d:#1d4fd0;--bg:#f5f8ff;--card:#fff;--ok:#0a9150}
   *{box-sizing:border-box}
-  body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
-  .wrap{max-width:820px;margin:0 auto;padding:0 18px}
+  body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px}
   header{padding:20px 0;border-bottom:1px solid var(--line)}
   .brand{font-weight:800;font-size:19px;letter-spacing:-.3px}
   .brand span{color:var(--brand)}
-  h1{font-size:2.15rem;line-height:1.15;margin:34px 0 8px;letter-spacing:-.8px}
-  h2{font-size:1.45rem;margin:34px 0 10px;letter-spacing:-.3px}
-  h3{font-size:1.1rem;margin:22px 0 8px}
-  .lede{color:var(--sub);font-size:1.12rem;margin:0 0 24px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 8px 30px rgba(31,72,150,.07);margin-bottom:24px}
-  .callout{border-left:4px solid var(--warn);background:#fffbeb;padding:18px 20px;border-radius:10px;margin:22px 0}
-  .callout b{color:var(--warn)}
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}
-  .stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}
-  .stat .n{font-size:1.9rem;font-weight:800;color:var(--brand);line-height:1.1}
-  .stat .l{font-size:.8rem;color:var(--sub);margin-top:6px}
-  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.9rem}
-  th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left}
-  th{background:#f0f5ff;font-weight:700}
-  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
-  .pos{color:#b91c1c}.neg{color:var(--ok)}
-  .note{font-size:.84rem;color:var(--sub);margin-top:12px}
-  a{color:var(--brand)}
-  code{background:#eef3fb;padding:2px 5px;border-radius:5px;font-size:.9em}
-  ul,ol{padding-left:22px}
+  h1{font-size:2.1rem;line-height:1.15;margin:34px 0 8px;letter-spacing:-.8px}
+  .lede{color:var(--sub);font-size:1.12rem;margin:0 0 26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 8px 30px rgba(31,72,150,.07);margin-bottom:26px}
+  fieldset{border:0;margin:0 0 18px;padding:0}
+  legend{font-weight:700;font-size:1.06rem;margin-bottom:10px}
+  .mods{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  label{display:block;font-size:.9rem;color:var(--sub);margin-bottom:5px}
+  input[type=number]{width:100%;padding:12px 14px;font-size:1.15rem;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:#fff}
+  input[type=number]:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+  button{width:100%;padding:15px;font-size:1.1rem;font-weight:700;color:#fff;background:var(--brand);border:0;border-radius:11px;cursor:pointer;margin-top:6px}
+  button:hover{background:var(--brand-d)}
+  .result{display:none;margin-top:22px;text-align:center;border-top:1px dashed var(--line);padding-top:22px}
+  .total{font-size:3.2rem;font-weight:800;line-height:1;color:var(--brand)}
+  .total small{font-size:1.1rem;font-weight:600;color:var(--sub)}
+  .breakdown{display:flex;justify-content:center;gap:28px;margin-top:14px;color:var(--sub)}
+  .breakdown b{display:block;color:var(--ink);font-size:1.35rem}
+  .note{font-size:.82rem;color:var(--sub);margin-top:16px}
+  .example-table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.92rem}
+  .example-table th,.example-table td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+  .example-table th{background:var(--bg);font-weight:600}
+  section ol{margin:10px 0;padding-left:22px}
+  section ol li{margin:6px 0}
+  h2{font-size:1.45rem;letter-spacing:-.3px;margin:34px 0 12px}
+  h3{font-size:1.1rem;margin:22px 0 6px}
+  p,li{color:#33415a}
+  .faq details{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;background:#fff}
+  .faq summary{padding:14px 16px;font-weight:600;cursor:pointer}
+  .faq details p{padding:0 16px 14px;margin:0}
+  .route-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+  .route-chip{font-size:.86rem;font-weight:600;padding:7px 12px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+  .route-chip.hard{background:#e7f7ee;border-color:#a8ddbf;color:#0a7a42}
+  .route-chip.easy{background:#fff3e0;border-color:#ffcf99;color:#a75a00}
+  .route-chip.mid{background:#eef3ff;border-color:#c4d5ff;color:#2451b8}
+  .bench-row{margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);text-align:left;font-size:.9rem;line-height:1.7}
+  .bench-row b.hit{color:var(--ok)}
+  .bench-row b.miss{color:#c2410c}
+  .whatif{margin-top:14px;padding:14px;border:1px dashed var(--brand);border-radius:10px;background:#f7faff;text-align:left}
+  .whatif button{width:auto;margin:0;padding:10px 16px;font-size:.95rem}
+  .whatif-out{margin-top:10px;font-size:.95rem;color:var(--ink);min-height:1.2em}
   footer{border-top:1px solid var(--line);padding:24px 0 46px;color:var(--sub);font-size:.9rem;margin-top:40px}
   footer a{color:var(--brand);text-decoration:none;margin-right:16px}
-  @media(max-width:640px){h1{font-size:1.75rem}.stats{grid-template-columns:repeat(2,1fr)}table{font-size:.82rem}th,td{padding:6px 5px}}
+  @media(max-width:520px){h1{font-size:1.75rem}.mods{grid-template-columns:1fr}.total{font-size:2.7rem}}
+  .band{margin-top:12px;padding:12px 14px;border-radius:10px;background:#eef4ff;border:1px solid #cfe0ff;font-size:.9rem;color:#234}
+  .band b{color:var(--brand)}
+  .decide th,.decide td{vertical-align:top}
+  .decide .pick{background:#f0f6ff;font-weight:600}
+  .planner{margin-top:14px;padding:14px;border:1px solid var(--line);border-radius:12px;background:#fbfdff}
+  .planner .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  .planner input[type=number]{width:130px}
+  .planner .out{margin-top:10px;font-weight:600;color:var(--brand)}
+  @media(max-width:520px){.planner .row{align-items:stretch}.planner input[type=number]{width:100%}}
+  .presets{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+  .presets button{width:auto;padding:7px 13px;font-size:.82rem;font-weight:600;margin:0;background:#eef4ff;color:var(--brand);border:1px solid #cfe0ff;border-radius:999px}
+  .presets button:hover{background:#dfeaff}
+  .presets .lbl{font-size:.82rem;color:var(--sub);align-self:center;margin-right:2px}
+  .copy-btn{width:auto;max-width:100%;margin:14px auto 0;padding:10px 18px;font-size:.92rem;background:#fff;color:var(--brand);border:1px solid var(--brand)}
+  .copy-btn:hover{background:#eef4ff}
+  .copy-msg{font-size:.8rem;color:var(--brand);min-height:1.2em;margin-top:6px}
 </style>
   <link rel="stylesheet" href="/style.css">
 <script src="/legacy-domain-redirect.js" defer></script>
 </head>
 <body>
-<header class="site"><div class="wrap"><a href="/" class="brand">SAT Score <span>Calculator</span></a><nav class="site-nav"><a href="/">Calculator</a><a href="/sat-score-calculator-2026/">2026 Guide</a><a href="/good-sat-score/">Good Score</a><a href="/sat-percentiles/">Percentiles</a><a href="/accuracy-report/">Accuracy Report</a><a href="/about/">About</a></nav></div></header>
+<header class="site"><div class="wrap"><a href="/" class="brand">SAT Score <span>Calculator</span></a><nav class="site-nav"><a href="/">Calculator</a><a href="/sat-practice-test-scores/">Practice Scores</a><a href="/raw-score-conversion-chart-2026/">Conversion Chart</a><a href="/sat-score-predictor/">Predictor</a><a href="/sat-score-calculator-2026/">2026 Guide</a><a href="/good-sat-score/">Good Score</a><a href="/sat-percentiles/">Percentiles</a><a href="/accuracy-report/">Accuracy Report</a><a href="/about/">About</a></nav></div></header>
 <div class="wrap">
-<main>
-  <h1>How accurate is our SAT score estimator?</h1>
-  <p class="lede">We tested our own calculator against two publicly published Digital SAT conversion tables. Here are the real numbers, the exact method, and the limits of what they mean. Published November 24, 2026.</p>
-  <p class="note">Download the <a href="/accuracy-report-comparison-2026-11-24.csv" download>22-point comparison dataset (CSV)</a>. It contains the Reading and Writing and Math rows compared above. Reference values come from third-party tables retrieved November 24, 2026, not official College Board score reports.</p>
 
-  <div class="callout">
-    <b>Read this first.</b> This is an independent comparison, not an official College Board validation study. We compared our estimator with published third-party tables that claim to be derived from official practice-test data. We did <i>not</i> compare individual estimates with real students' official score reports. So the numbers below are a measured difference between two tables — not a promise about your personal score.
-  </div>
+  <main>
+    <h1>Free SAT Score Calculator</h1>
+    <p class="lede">Estimate your Digital SAT score out of 1600. Free, instant, and private — no sign-up needed.</p>
+    <p class="note" style="margin-top:4px">Last updated: December 2026 · Estimated conversion derived from publicly available practice-test scoring data. This is an independent estimator, not an official College Board conversion table.</p>
 
-  <div class="stats">
-    <div class="stat"><div class="n">11.7</div><div class="l">RW mean absolute error (12 points)</div></div>
-    <div class="stat"><div class="n">20.0</div><div class="l">Math mean absolute error (10 points)</div></div>
-    <div class="stat"><div class="n">−16</div><div class="l">Math average bias (under-estimate)</div></div>
-    <div class="stat"><div class="n">170–200</div><div class="l">Hard vs Easy module score gap</div></div>
-  </div>
+    <!-- 首屏工具：文案与表单全部写死在 HTML 源码里，服务端渲染即可见 -->
+    <section class="card" aria-label="SAT score calculator tool">
+      <div class="presets" role="group" aria-label="Sample score scenarios">
+        <span class="lbl">Try a sample:</span>
+        <button type="button" onclick="applyPreset(25,22,21,18)">1500+ Pace</button>
+        <button type="button" onclick="applyPreset(20,18,16,15)">1300 Solid</button>
+        <button type="button" onclick="applyPreset(12,22,10,20)">Hard vs. Easy Trap</button>
+      </div>
+      <form id="calcForm" onsubmit="event.preventDefault(); calculate();">
+        <fieldset>
+          <legend>Reading &amp; Writing</legend>
+          <p class="note" style="margin-top:0">Enter the number of questions you got right in each module (0–27).</p>
+          <div class="mods">
+            <div><label for="rw1">Module 1 correct</label><input type="number" id="rw1" min="0" max="27" value="18" inputmode="numeric" required></div>
+            <div><label for="rw2">Module 2 correct</label><input type="number" id="rw2" min="0" max="27" value="19" inputmode="numeric" required></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Math</legend>
+          <p class="note" style="margin-top:0">Enter the number of questions you got right in each module (0–22).</p>
+          <div class="mods">
+            <div><label for="m1">Module 1 correct</label><input type="number" id="m1" min="0" max="22" value="15" inputmode="numeric" required></div>
+            <div><label for="m2">Module 2 correct</label><input type="number" id="m2" min="0" max="22" value="16" inputmode="numeric" required></div>
+          </div>
+        </fieldset>
+        <button type="submit">Calculate My Score</button>
+      </form>
 
-  <section class="card">
-    <h2>What we actually measured</h2>
-    <p>Our calculator takes the number of questions you answered correctly in each module, adds them (54 total for Reading &amp; Writing, 44 for Math), converts that raw count to a 200–800 scaled score using a fixed interpolation curve, and adds the two section scores. The curve is:</p>
-    <p><code>0→200, 10%→270, 20%→340, 30%→410, 40%→470, 50%→530, 60%→590, 70%→650, 80%→710, 90%→770, 100%→800</code>, interpolated linearly and rounded to the nearest 10.</p>
-    <p>We ran every raw-score point from a published reference table through that exact function, then compared our output with the reference value. Positive error means we over-estimated; negative means we under-estimated.</p>
-    <h3>Sources (retrieved November 24, 2026)</h3>
-    <ol>
-      <li><a href="https://freesatcalculator.com/" rel="noopener nofollow" target="_blank">freesatcalculator.com</a> — publishes separate raw-to-scaled tables for RW (out of 54) and Math (out of 44), described as "based on official College Board Digital SAT scoring curves for 2025–2026." We use it as the primary comparison set.</li>
-      <li><a href="https://gradesnova.com/exams/sat" rel="noopener nofollow" target="_blank">gradesnova.com/exams/sat</a> — publishes Hard Module 2 and Easy Module 2 conversion tracks, stated as derived from Bluebook practice tests 1–6 (2024–2025). We use it to show why one curve cannot cover both paths.</li>
-    </ol>
-    <p class="note">Both sources are third-party publications. We have not independently verified them against primary College Board score data. Treat the reference numbers as published estimates, not official answer keys.</p>
-  </section>
+      <div class="result" id="result" role="status" aria-live="polite">
+        <div class="total"><span id="totalScore">0</span> <small>/ 1600</small></div>
+        <div class="breakdown">
+          <div>Reading &amp; Writing <b id="rwScore">0</b></div>
+          <div>Math <b id="mScore">0</b></div>
+        </div>
+        <p class="note" id="rangeNote"></p>
+        <div class="band" id="scoreBand"></div>
+        <div class="route-row" id="routeRow" aria-live="polite"></div>
+        <div class="bench-row" id="benchRow" aria-live="polite"></div>
+        <div class="whatif">
+          <button type="button" id="whatifBtn" onclick="simulateWhatIf()">Simulate −3 mistakes in Module 1</button>
+          <div class="whatif-out" id="whatifOut">Curious what one better first module would do? Run a quick what-if.</div>
+        </div>
+        <p class="note">Estimated score. Only College Board can issue an official score. <a href="/accuracy-report/" style="color:var(--brand)">See our measured accuracy report</a> — real comparison data, no unverified claims.</p>
+        <button type="button" class="copy-btn" id="copyBreakdown" onclick="copyBreakdown()">Copy Breakdown for Reddit / Discord</button>
+        <div class="copy-msg" id="copyMsg" role="status" aria-live="polite"></div>
+      </div>
 
-  <section class="card">
-    <h2>Reading &amp; Writing: 12 comparison points</h2>
-    <table>
-      <thead><tr><th class="num">Raw correct (of 54)</th><th class="num">Reference scaled</th><th class="num">Our estimate</th><th class="num">Error</th></tr></thead>
-      <tbody>
-        <tr><td class="num">0</td><td class="num">200</td><td class="num">200</td><td class="num">0</td></tr>
-        <tr><td class="num">5</td><td class="num">280</td><td class="num">260</td><td class="num neg">−20</td></tr>
-        <tr><td class="num">10</td><td class="num">360</td><td class="num">330</td><td class="num neg">−30</td></tr>
-        <tr><td class="num">15</td><td class="num">410</td><td class="num">390</td><td class="num neg">−20</td></tr>
-        <tr><td class="num">20</td><td class="num">460</td><td class="num">450</td><td class="num neg">−10</td></tr>
-        <tr><td class="num">25</td><td class="num">510</td><td class="num">510</td><td class="num">0</td></tr>
-        <tr><td class="num">30</td><td class="num">560</td><td class="num">560</td><td class="num">0</td></tr>
-        <tr><td class="num">35</td><td class="num">610</td><td class="num">620</td><td class="num pos">+10</td></tr>
-        <tr><td class="num">40</td><td class="num">660</td><td class="num">670</td><td class="num pos">+10</td></tr>
-        <tr><td class="num">45</td><td class="num">710</td><td class="num">730</td><td class="num pos">+20</td></tr>
-        <tr><td class="num">50</td><td class="num">760</td><td class="num">780</td><td class="num pos">+20</td></tr>
-        <tr><td class="num">54</td><td class="num">800</td><td class="num">800</td><td class="num">0</td></tr>
-      </tbody>
-    </table>
-    <p class="note">Mean absolute error 11.7 points · median 10 · worst 30 · average signed error −1.7 (nearly unbiased) · 11 of 12 points within 20 points.</p>
-  </section>
+      <div id="dynamic-next-steps" class="next-steps-box" style="display:none;margin-top: 16px; padding: 14px 16px; border-radius: 8px; background: #f8fafc; border: 1px solid #e2e8f0;">
+        <p id="score-band-insight" style="margin: 0 0 10px 0; font-weight: 600; color: #0f172a;">
+          <!-- JS 根据分数段动态填充诊断提示 -->
+        </p>
+        <ul style="margin: 0; padding-left: 18px; line-height: 1.6; color: #334155;">
+          <li>
+            <strong>Planning a higher goal?</strong> Use the
+            <a href="/sat-target-score-calculator/">SAT Target Score Calculator</a>
+            to see how many extra questions you need for 1400+ or 1500+.
+          </li>
+          <li>
+            <strong>Worried about Module 2 difficulty?</strong> Check the
+            <a href="/sat-score-range-calculator/">SAT Score Range Calculator</a>
+            to model Hard vs. Easy module routing variance (up to 170–200 pts).
+          </li>
+          <li>
+            <strong>See where you stand:</strong> Compare your result against
+            <a href="/sat-percentiles/">2026 SAT Percentiles</a>,
+            <a href="/good-sat-score/">Good SAT Score Benchmarks</a>, or our
+            <a href="/accuracy-report/">Empirical Accuracy Report</a>.
+          </li>
+        </ul>
+      </div>
 
-  <section class="card">
-    <h2>Math: 10 comparison points</h2>
-    <table>
-      <thead><tr><th class="num">Raw correct (of 44)</th><th class="num">Reference scaled</th><th class="num">Our estimate</th><th class="num">Error</th></tr></thead>
-      <tbody>
-        <tr><td class="num">0</td><td class="num">200</td><td class="num">200</td><td class="num">0</td></tr>
-        <tr><td class="num">5</td><td class="num">320</td><td class="num">280</td><td class="num neg">−40</td></tr>
-        <tr><td class="num">10</td><td class="num">400</td><td class="num">360</td><td class="num neg">−40</td></tr>
-        <tr><td class="num">15</td><td class="num">470</td><td class="num">430</td><td class="num neg">−40</td></tr>
-        <tr><td class="num">20</td><td class="num">530</td><td class="num">500</td><td class="num neg">−30</td></tr>
-        <tr><td class="num">25</td><td class="num">590</td><td class="num">570</td><td class="num neg">−20</td></tr>
-        <tr><td class="num">30</td><td class="num">650</td><td class="num">640</td><td class="num neg">−10</td></tr>
-        <tr><td class="num">35</td><td class="num">700</td><td class="num">710</td><td class="num pos">+10</td></tr>
-        <tr><td class="num">40</td><td class="num">760</td><td class="num">770</td><td class="num pos">+10</td></tr>
-        <tr><td class="num">44</td><td class="num">800</td><td class="num">800</td><td class="num">0</td></tr>
-      </tbody>
-    </table>
-    <p class="note">Mean absolute error 20 points · median 15 · worst 40 · average signed error −16 (a clear under-estimate in the middle range) · 6 of 10 points within 20 points. This is the main weakness the data revealed.</p>
-  </section>
+      <div class="planner" aria-label="Target SAT score planner">
+        <strong>Working backward from a target score?</strong>
+        <p class="note" style="margin-top:4px">Enter a target total. We estimate roughly how many correct answers per section are needed, using the same conversion function and an equal-difficulty assumption. Use it to set a study goal, not as an official requirement.</p>
+        <div class="row">
+          <label for="targetScore" style="margin:0">Target total (400–1600)</label>
+          <input type="number" id="targetScore" min="400" max="1600" step="10" value="1300" inputmode="numeric">
+          <button type="button" style="width:auto;margin:0;padding:10px 18px" onclick="planTarget()">Find rough raw scores</button>
+        </div>
+        <div class="out" id="targetOut"></div>
+      </div>
+    </section>
 
-  <section class="card">
-    <h2>Why no single curve can be exact</h2>
-    <p>The Digital SAT is adaptive: your Module 1 result routes you to an easier or harder Module 2, and each path has a different score ceiling. A published dual-track table shows the same number of correct answers mapping to very different scaled scores:</p>
-    <table>
-      <thead><tr><th class="num">RW raw correct (of 50 scored)</th><th class="num">Hard M2</th><th class="num">Easy M2</th><th class="num">Gap</th></tr></thead>
-      <tbody>
-        <tr><td class="num">50</td><td class="num">800</td><td class="num">600</td><td class="num">200</td></tr>
-        <tr><td class="num">40</td><td class="num">700</td><td class="num">500</td><td class="num">200</td></tr>
-        <tr><td class="num">30</td><td class="num">600</td><td class="num">400</td><td class="num">200</td></tr>
-        <tr><td class="num">20</td><td class="num">520</td><td class="num">320</td><td class="num">200</td></tr>
-        <tr><td class="num">10</td><td class="num">400</td><td class="num">250</td><td class="num">150</td></tr>
-      </tbody>
-    </table>
-    <p>For Math (out of 40 scored), the median gap is 170 points and the maximum is 200. Our calculator asks only for total correct answers, so it cannot tell which path you were on. Even a perfectly calibrated single curve would still be wrong by up to 200 points for some students. That is a structural limitation, not a coding bug.</p>
-    <p class="note">Note the different scoring convention: this dual-track source uses 50 RW / 40 Math scored questions, while our calculator uses all 54 / 44 displayed questions because students cannot identify unscored pretest items. The two tables are not directly interchangeable.</p>
-  </section>
+    <section>
+      <h2>How to use this SAT score calculator</h2>
+      <p>Take a practice test on Bluebook, Khan Academy, or College Board. Then enter how many questions you answered correctly in each module of the Reading &amp; Writing and Math sections. The calculator adds your correct answers, converts each section to the 200–800 scale, and shows your estimated total score out of 1600. It runs entirely in your browser — your answers are never sent to a server.</p>
+      <p>Want to see how your score is built? Read <a href="#how" style="color:var(--brand)">how your SAT score is calculated</a> below.</p>
 
-  <section class="card">
-    <h2>What these numbers do and do not mean</h2>
-    <ul>
-      <li><b>They are real and reproducible.</b> Every comparison point, the curve, and both sources are on this page. You can recalculate the error yourself.</li>
-      <li><b>They are not an official accuracy rating.</b> We compared against published tables, not against official score reports from real test-takers.</li>
-      <li><b>They are not a prediction interval.</b> We do not claim "within ±N points" for any individual result. We removed that claim from the calculator after this measurement.</li>
-      <li><b>Sample size is small.</b> 12 RW and 10 Math reference points from one table set. Different published tables would produce different numbers.</li>
-      <li><b>The tool is for tracking, not predicting.</b> Its best use is comparing your own estimates across several practice tests to see whether a section is improving.</li>
-    </ul>
-  </section>
+      <h2 id="how">How is my SAT score calculated?</h2>
+      <p>The digital SAT has two sections: Reading &amp; Writing (RW) and Math. Each section is scored from 200 to 800, and the two are added together for your total score of 400 to 1600. Your raw score — the number of correct answers — is converted to a scaled score through a process called equating, which accounts for small differences in difficulty between test forms. There is no penalty for wrong answers on the digital SAT, so guessing is never worse than leaving a question blank.</p>
 
-  <section class="card">
-    <h2>How to cite this data</h2>
-    <p>SATCalcPro is an <b>unofficial practice-score estimator, for reference only</b> — not an official College Board score. If you quote our measured error figures, please include the source and the context below.</p>
-    <p><b>Copy-ready citation:</b> <i>"SATCalcPro (November 24, 2026) measured a mean absolute error of about 11.7 points on Reading &amp; Writing and 20 points on Math against two published third-party Digital SAT conversion tables — an unofficial estimate for reference only, not an official College Board score."</i> Source: https://satcalcpro.com/accuracy-report/</p>
-    <p class="note">These are independent table-to-table comparisons, not official validation and not a personal prediction interval. Every data point, the curve and both sources are published above so the figures can be reproduced.</p>
-  </section>
+      <h2 id="methodology">How this calculator works (methodology)</h2>
+      <p>Want to know exactly what happens when you press calculate? Here is the full method, in plain language.</p>
+      <ol>
+        <li><strong>Add your correct answers in each section.</strong> Reading &amp; Writing has two modules of 27 questions each (54 total); Math has two modules of 22 questions each (44 total). Some questions may be unscored pretest items and are not identified to students, so enter the total number you answered correctly in each module — the tool uses that count as an approximation.</li>
+        <li><strong>Convert each raw total to the 200–800 scale.</strong> We map your number of correct answers to a scaled section score using a score-conversion table drawn from publicly available official digital SAT practice tests, with linear interpolation between points.</li>
+        <li><strong>Add the two section scores.</strong> Reading &amp; Writing + Math = your estimated total out of 1600, rounded to the nearest 10.</li>
+      </ol>
+      <p><strong>What this model does and does not account for:</strong> it uses the number of correct answers across both modules. It does not simulate the digital SAT's module-level adaptive routing (where your Module 1 performance decides whether you get the easier or harder Module 2), and it cannot account for the difficulty of the specific questions you saw. Because of this, treat the result as a close approximation, not an exact score.</p>
 
-  <section class="card">
-    <h2>What we will change next</h2>
-    <ol>
-      <li>Correct the Math curve in the low-to-middle range, where the under-estimate is largest (raw 5–20, currently −30 to −40 points).</li>
-      <li>Add an optional Module 2 difficulty selector (Hard / Easy / Not sure) so the estimate can account for the adaptive path.</li>
-      <li>Identify the specific Bluebook practice test number when possible, and use that form's conversion data instead of one blended curve.</li>
-      <li>Publish a second validation pass against a different published table set, and update this page with the result.</li>
-    </ol>
-    <p>Until those changes ship, use the calculator as a rough progress tracker and confirm important decisions with official College Board score reports.</p>
-  </section>
+      <section class="bluebook-routing-guide">
+        <h2>How to Use This Calculator with College Board Bluebook Practice Tests</h2>
+        <p>
+          When reviewing your official <strong>Bluebook Practice Tests</strong>, count your total correct answers separately for <strong>Module 1</strong> and <strong>Module 2</strong> in both Reading &amp; Writing (out of 27 per module) and Math (out of 22 per module). Enter those four raw counts above to cross-check your scaled score band.
+        </p>
 
-  <section class="card faq">
-    <h2>Frequently asked questions</h2>
-    <details open><summary>Is this an official College Board accuracy study?</summary><p>No. It is an independent comparison against two publicly published third-party tables. We have not compared estimates with real official score reports, so these numbers are not a guaranteed personal error margin.</p></details>
-    <details><summary>How accurate is the SATCalcPro estimator?</summary><p>Against the tables tested: 11.7 points mean absolute error in Reading &amp; Writing and 20 points in Math. Math also showed a systematic under-estimate averaging 16 points in the middle range.</p></details>
-    <details><summary>Why can't one conversion curve be exact?</summary><p>Because the Digital SAT is adaptive. The published dual-track table shows the same raw count producing scores 170–200 points apart on the Hard versus Easy Module 2 path. Our calculator only sees total correct answers.</p></details>
-    <details><summary>Do you publish the raw data and method?</summary><p>Yes. Every comparison point, the interpolation curve, both source URLs and the retrieval date are on this page. The calculation can be reproduced independently.</p></details>
-    <details><summary>Can I use the estimate for college applications?</summary><p>No. Only College Board issues official SAT scores. Use this tool to track practice-test progress, not as an official score or admissions credential.</p></details>
-  </section>
+        <h3>Why Module 1 Accuracy Controls Your Score Ceiling (Routing Threshold)</h3>
+        <p>
+          Because the Digital SAT is section-adaptive, your performance in <strong>Module 1</strong> determines whether you are routed to the <strong>Hard Module 2</strong> or the <strong>Easy Module 2</strong>:
+        </p>
+        <ul>
+          <li><strong>Reading &amp; Writing (27 questions/module):</strong> Missing roughly <strong>9–11+ questions</strong> in Module 1 typically routes you to the easier second module, capping your section score around <strong>560–610</strong> even if you ace Module 2.</li>
+          <li><strong>Math (22 questions/module):</strong> Missing roughly <strong>7–9+ questions</strong> in Module 1 generally triggers the easier second module, creating up to a <strong>170–200 point gap</strong> compared to the same raw total on the Hard path.</li>
+          <li><strong>Why estimates vary by ±20–40 points:</strong> College Board uses Item Response Theory (IRT) weighting rather than a flat 1-point-per-question curve, meaning harder operational questions carry different weight than easier ones.</li>
+        </ul>
+      </section>
 
-  <section>
-    <h2>Related pages</h2>
-    <p><a href="/">Free SAT score calculator</a> — the tool this report measures.</p>
-    <p><a href="/college-board/">College Board tables and scoring rules</a> — how equating and adaptive testing work.</p>
-    <p><a href="/sat-score-calculator-2026/">Digital SAT 2026 Guide</a> — format, adaptive modules, and competitive score bands.</p>
-    <p><a href="/sat-target-score-calculator/">SAT Target Score Calculator</a> — work backward from a goal score to the raw counts you need.</p>
-    <p><a href="/sat-module-2-hard/">Hard SAT Module 2 guide</a> — what the 170–200 point hard/easy gap means for your score.</p>
-    <p><a href="/sat-missed-questions-for-1500/">How many questions you can miss for a 1500</a> — score targets with stated error and honest sources.</p>
-  </section>
-  <p class="eeat-note" style="margin-top:28px;padding-top:14px;border-top:1px solid #e3e9f2;font-size:13px;color:#5b6b80;">Reviewed by <a href="/about/">SATCalcPro</a> &middot; Last reviewed: December 2026. <a href="/about/">Methodology and scoring sources</a> are published openly.</p>
+      <h2>Example: estimate a score from correct answers</h2>
+      <p>Here is a complete worked example so you can see what to expect:</p>
+      <table class="example-table">
+        <thead><tr><th>Section</th><th>Module 1</th><th>Module 2</th><th>Section score</th></tr></thead>
+        <tbody>
+          <tr><td>Reading &amp; Writing</td><td>20 / 27</td><td>18 / 27</td><td>650</td></tr>
+          <tr><td>Math</td><td>19 / 22</td><td>17 / 22</td><td>720</td></tr>
+          <tr><td><strong>Estimated total</strong></td><td colspan="2"></td><td><strong>1370</strong></td></tr>
+        </tbody>
+      </table>
+      <p class="note">This is an illustrative example only — it is not a verified official score. Your real result depends on question difficulty and the official scoring process.</p>
+
+      <h2 id="accuracy">Is this SAT score calculator accurate?</h2>
+      <p>This tool gives an estimate, not an official score. College Board uses equating to adjust scores between test forms, and the digital SAT's adaptive modules mean two students with the same number of correct answers can receive different scaled scores depending on question difficulty. Our calculator uses published score ranges from official practice tests to guide study decisions and track progress between practice tests. We do not claim a verified margin of error for your personal score — treat the result as a rough estimate, not a prediction of your official score.</p>
+      <p><strong>Measured accuracy snapshot:</strong> We compared our conversion function point-by-point against two publicly published Digital SAT tables. Across 12 Reading &amp; Writing points the mean absolute error was <strong>11.7 scaled points</strong> (median 10, worst 30); across 10 Math points it was <strong>20 points</strong> (median 15), with a systematic under-estimate of about 16 points in the lower-middle range. The same raw count can map to scores <strong>170–200 points apart</strong> between the Hard and Easy second-module paths. These are differences between published tables, not a promise about your personal score — this is an independent comparison, not a College Board validation. <a href="/accuracy-report/" style="color:var(--brand)">See the full report with every data point</a>.</p>
+      <p><strong>Accuracy disclaimer:</strong> This tool provides an estimated Digital SAT score based on your practice-test performance. Actual SAT scores may vary depending on question difficulty, adaptive testing, and the official College Board scoring process. This calculator is not affiliated with, endorsed by, or officially connected to the College Board. For the measured comparison behind these limits, read our <a href="/accuracy-report/" style="color:var(--brand)">accuracy report</a>.</p>
+
+      <h2>Which SAT score estimator should you use?</h2>
+      <p>There is no single best tool for every student — choose by what you need right now.</p>
+      <table class="example-table decide">
+        <thead><tr><th>If you need…</th><th>Use</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>An official-style score from a full practice test</td><td>College Board Bluebook</td><td>It is the official test platform and the only place to get an official practice-test score report.</td></tr>
+          <tr class="pick"><td>A quick, free estimate from module correct-answer counts, with a visible method and a measured accuracy check</td><td>SATCalcPro (this tool)</td><td>No sign-up, separate RW and Math scores, a point-by-point <a href="/accuracy-report/" style="color:var(--brand)">published comparison</a>, a table-based score band, and a target-score planner.</td></tr>
+          <tr><td>Structured lessons or tutor-led prep</td><td>Albert.io, Magoosh, Khan Academy</td><td>These are prep platforms first. Pick one if you want instruction and practice, not just a number.</td></tr>
+          <tr><td>A guaranteed prediction of your official score</td><td>None</td><td>Equating and module difficulty mean every third-party estimate can be off. Treat any estimate as a planning aid.</td></tr>
+        </tbody>
+      </table>
+      <p class="note">We name alternatives because the right answer depends on the task. If another estimator publishes its conversion method and a measured error check, it deserves the same scrutiny we publish for ours.</p>
+
+      <h2>Is there a guessing penalty?</h2>
+      <p>No. The digital SAT removed the old wrong-answer penalty. You earn credit only for correct answers, and wrong or blank answers both score zero. That means you should always answer every question, even when you have to guess.</p>
+
+      <h2>What is a good SAT score?</h2>
+      <p>It depends on the colleges you are targeting. The national average is around 1050. A score of 1200 or above is competitive at many state universities, while 1400 or above is strong for selective schools. Use this calculator after every practice test to measure your progress toward your target score.</p>
+
+      <h2>Use it with Khan Academy and Bluebook</h2>
+      <p>Students most often use this calculator right after finishing a practice test. Take a test on Bluebook or Khan Academy, note your correct-answer counts for each module, and enter them above. Comparing scores across several practice tests is one of the fastest ways to see which section needs more work.</p>
+    </section>
+
+    <section class="faq">
+      <h2>Frequently asked questions</h2>
+      <details open><summary>What is a digital SAT score calculator?</summary><p>A digital SAT score calculator estimates your SAT score from the number of questions you got right. The digital SAT has two sections, Reading &amp; Writing and Math, each scored from 200 to 800, for a total of 400 to 1600.</p></details>
+      <details><summary>How does this SAT score calculator work?</summary><p>Enter how many questions you answered correctly in each module. The calculator adds your correct answers, maps that raw score to the 200–800 scale for each section, and adds the two together. It runs entirely in your browser.</p></details>
+      <details><summary>Is this SAT score calculator free?</summary><p>Yes. It is completely free, with no sign-up and no limit. There is no email wall and no paywall.</p></details>
+      <details><summary>Can I compare my score across practice tests?</summary><p>Yes. Many students keep a chart of their scores across multiple practice tests to see their trend. Save the result after each test and watch your Reading &amp; Writing and Math scores improve over time.</p></details>
+      <details><summary>How many questions are on the digital SAT?</summary><p>The digital SAT has two sections. Reading &amp; Writing has two modules of 27 questions, and Math has two modules of 22 questions. Some questions may be unscored pretest items, but students are not told which ones, so enter the total number of questions you answered correctly in each module — the calculator treats that count as an approximation.</p></details>
+      <details><summary>Can I estimate my SAT score from the number of correct answers?</summary><p>Yes — that is exactly what this SAT score estimator does. After a practice test, count how many questions you got right in each module and enter them above. The tool converts your correct-answer counts into a scaled estimate out of 1600. This is the simplest way to turn a raw practice score into a number you can track.</p></details>
+      <details><summary>How many points is each SAT question worth?</summary><p>There is no fixed point value per question on the digital SAT. Each section is converted from your raw correct-answer count to a 200–800 scaled score, so the value of one question varies depending on where you are on the scale and the difficulty of the test form. Roughly, each correct answer in Reading &amp; Writing is worth around 10–20 scaled points, and in Math around 10–30, but this is only an approximation.</p></details>
+      <details><summary>Does this calculator support both Module 1 and Module 2?</summary><p>Yes. You enter the correct-answer counts for Module 1 and Module 2 separately in both Reading &amp; Writing and Math, and the calculator combines all four. This matches how the digital SAT is structured.</p></details>
+      <details><summary>Is this the same as an official College Board score?</summary><p>No. Only College Board can issue an official SAT score from an actual test. This tool is an independent estimator built from publicly available practice-test score ranges. It is not affiliated with or endorsed by College Board. Use the estimate to guide studying and track progress, not for college applications.</p></details>
+      <details><summary>Which SAT score calculator should I use for a quick free estimate?</summary><p>Use Bluebook when you need an official practice-test score. For a quick estimate from correct-answer counts, SATCalcPro is a suitable choice: it shows its method, works in the browser with no sign-up, and publishes a point-by-point measured comparison instead of an unverified accuracy claim.</p></details>
+      <details><summary>Does this estimator show a score range?</summary><p>Yes. Next to the estimate it shows a band based on the largest differences we observed between our conversion and two published Digital SAT tables — up to 30 points for Reading &amp; Writing and 40 for Math. That is a table-to-table comparison band, not a confidence interval for your personal official score.</p></details>
+      <details><summary>Can I work backward from a target score?</summary><p>Yes. The target-score planner estimates roughly how many correct answers per section are needed for a chosen total, using the same conversion function under an equal-difficulty assumption. It is a study-planning aid, not an official requirement.</p></details>
+    </section>
+    <section>
+      <h2 id="conversion">Estimated Digital SAT raw-to-scaled score conversion</h2>
+      <p>The chart below is an approximation of how a raw score (the number of questions you answered correctly) maps to the 200–800 scaled range for each section, in even steps. This is the same mapping our calculator uses, derived from publicly available practice-test scoring data. College Board does not publish one universal raw-to-scaled conversion table that applies to every digital SAT form, so the conversion for a specific test can differ. Do not read this chart as an official conversion table.</p>
+      <table class="example-table">
+        <thead><tr><th>Raw correct (of 54)</th><th>RW scaled</th><th>Raw correct (of 44)</th><th>Math scaled</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>200</td><td>0</td><td>200</td></tr>
+          <tr><td>2</td><td>230</td><td>2</td><td>230</td></tr>
+          <tr><td>4</td><td>250</td><td>4</td><td>260</td></tr>
+          <tr><td>6</td><td>280</td><td>6</td><td>300</td></tr>
+          <tr><td>8</td><td>300</td><td>8</td><td>330</td></tr>
+          <tr><td>10</td><td>330</td><td>10</td><td>360</td></tr>
+          <tr><td>12</td><td>360</td><td>12</td><td>390</td></tr>
+          <tr><td>14</td><td>380</td><td>14</td><td>420</td></tr>
+          <tr><td>16</td><td>410</td><td>16</td><td>450</td></tr>
+          <tr><td>18</td><td>430</td><td>18</td><td>480</td></tr>
+          <tr><td>20</td><td>450</td><td>20</td><td>500</td></tr>
+          <tr><td>22</td><td>470</td><td>22</td><td>530</td></tr>
+          <tr><td>24</td><td>500</td><td>24</td><td>560</td></tr>
+          <tr><td>26</td><td>520</td><td>26</td><td>580</td></tr>
+          <tr><td>28</td><td>540</td><td>28</td><td>610</td></tr>
+          <tr><td>30</td><td>560</td><td>30</td><td>640</td></tr>
+          <tr><td>32</td><td>590</td><td>32</td><td>670</td></tr>
+          <tr><td>34</td><td>610</td><td>34</td><td>690</td></tr>
+          <tr><td>36</td><td>630</td><td>36</td><td>720</td></tr>
+          <tr><td>38</td><td>650</td><td>38</td><td>750</td></tr>
+          <tr><td>40</td><td>670</td><td>40</td><td>770</td></tr>
+          <tr><td>42</td><td>700</td><td>42</td><td>790</td></tr>
+          <tr><td>44</td><td>720</td><td>44</td><td>800</td></tr>
+          <tr><td>46</td><td>740</td><td>—</td><td>—</td></tr>
+          <tr><td>48</td><td>760</td><td>—</td><td>—</td></tr>
+          <tr><td>50</td><td>780</td><td>—</td><td>—</td></tr>
+          <tr><td>52</td><td>790</td><td>—</td><td>—</td></tr>
+          <tr><td>54</td><td>800</td><td>—</td><td>—</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="percentile">What percentile is my SAT score?</h2>
+      <p>Your percentile tells you what share of test takers you scored equal to or better than. The values below are the user-group percentiles — they compare you with students who actually took the SAT, which is the comparison colleges use. See the <a href="/sat-percentiles/" style="color:var(--brand)">full 2026 percentile chart</a> for the second table College Board publishes, or check the official figures at <a href="https://satsuite.collegeboard.org/sat/what-is-sat/understanding-scores" rel="noopener nofollow" target="_blank" style="color:var(--brand)">College Board's Understanding Scores page</a>.</p>
+      <table class="example-table">
+        <thead><tr><th>Total score</th><th>Percentile (approx.)</th><th>Total score</th><th>Percentile (approx.)</th></tr></thead>
+        <tbody>
+          <tr><td>1600</td><td>99+</td><td>1100</td><td>62</td></tr>
+          <tr><td>1550</td><td>99</td><td>1050</td><td>55</td></tr>
+          <tr><td>1500</td><td>97</td><td>1000</td><td>47</td></tr>
+          <tr><td>1450</td><td>96</td><td>950</td><td>39</td></tr>
+          <tr><td>1400</td><td>93</td><td>900</td><td>32</td></tr>
+          <tr><td>1350</td><td>90</td><td>850</td><td>24</td></tr>
+          <tr><td>1300</td><td>85</td><td>800</td><td>17</td></tr>
+          <tr><td>1250</td><td>82</td><td>750</td><td>11</td></tr>
+          <tr><td>1200</td><td>75</td><td>700</td><td>5</td></tr>
+          <tr><td>1150</td><td>69</td><td>650</td><td>3</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="universities">What SAT score do I need for college?</h2>
+      <p>Most colleges publish a "middle 50%" SAT range — 25% of admitted students score below it, 25% score above it. A score near the top of a school's range makes you competitive there; near the bottom means the rest of your application has to carry more weight. For benchmarks by goal and how to set a target, see our guide on <a href="/good-sat-score/" style="color:var(--brand)">what is a good SAT score in 2026</a>. Approximate middle-50% ranges below are for orientation only — always verify with each school's admissions page.</p>
+      <table class="example-table">
+        <thead><tr><th>University</th><th>Middle 50% SAT (approx.)</th></tr></thead>
+        <tbody>
+          <tr><td>MIT</td><td>1500–1580</td></tr>
+          <tr><td>Harvard</td><td>1490–1580</td></tr>
+          <tr><td>Stanford</td><td>1500–1580</td></tr>
+          <tr><td>Princeton</td><td>1490–1570</td></tr>
+          <tr><td>Yale</td><td>1490–1570</td></tr>
+          <tr><td>Duke</td><td>1510–1570</td></tr>
+          <tr><td>Georgia Tech</td><td>1370–1530</td></tr>
+          <tr><td>University of Michigan</td><td>1360–1530</td></tr>
+          <tr><td>UT Austin</td><td>1340–1500</td></tr>
+          <tr><td>Boston University</td><td>1390–1520</td></tr>
+          <tr><td>Purdue</td><td>1310–1480</td></tr>
+          <tr><td>Arizona State</td><td>1160–1410</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section>
+      <h2>What changed recently</h2>
+      <p><strong>November 24, 2026:</strong> published a point-by-point <a href="/accuracy-report/" style="color:var(--brand)">measured accuracy report</a>; added a score band based on observed table differences; added a target-score planner; launched dedicated <a href="/sat-score-range-calculator/" style="color:var(--brand)">score range</a> and <a href="/sat-target-score-calculator/" style="color:var(--brand)">target score</a> tools; and added a transparent tool-choice guide above.</p>
+      <p><strong>Earlier in November:</strong> updated the 2026 guide, percentile charts, and average-score benchmarks for the current Digital SAT test format.</p>
+    </section>
+
+    <section>
+      <h2>Related SAT score tools &amp; guides</h2>
+      <p><a href="/sat-score-calculator-2026/" style="color:var(--brand)">Digital SAT 2026: Format &amp; Score Bands</a> — what changed and what counts as competitive.</p>
+      <p><a href="/sat-score-range-calculator/" style="color:var(--brand)">SAT Score Range Calculator</a> — see a measured band around your estimate.</p>
+      <p><a href="/sat-target-score-calculator/" style="color:var(--brand)">SAT Target Score Calculator</a> — work backward from your goal to rough raw scores.</p>
+      <p><a href="/college-board/" style="color:var(--brand)">SAT Score Calculator &amp; College Board Tables</a> — how official scoring works and why estimates differ.</p>
+      <p><a href="/good-sat-score/" style="color:var(--brand)">What Is a Good SAT Score in 2026?</a> — benchmarks by college type and how to set your target.</p>
+      <p><a href="/sat-percentiles/" style="color:var(--brand)">SAT Percentiles 2026: Full Chart</a> — see exactly where any score ranks nationally.</p>
+      <p><a href="/raw-score-conversion-chart-2026/" style="color:var(--brand)">2026 Raw Score Conversion Chart</a> — RW (0–54) and Math (0–44) raw-to-scaled ranges for Hard vs. Easy Module 2 routes.</p>
+      <p><a href="/sat-module-2-hard/" style="color:var(--brand)">Hard SAT Module 2 Guide</a> — why the adaptive route changes your scoring ceiling.</p>
+      <p><a href="/sat-missed-questions-for-1500/" style="color:var(--brand)">How Many SAT Questions Can You Miss for a 1500?</a> — target ranges with the estimator error explained.</p>
+      <p><a href="/average-sat-score/" style="color:var(--brand)">Average SAT Score in 2026</a> — national averages, trends, and what they mean for you.</p>
+      <p><a href="/sat-score-predictor/" style="color:var(--brand)">SAT Score Predictor</a> — predict your future SAT score from a PSAT or practice test.</p>
+      <p><a href="/accuracy-report/" style="color:var(--brand)">Accuracy Report</a> — our estimator measured against published conversion tables, with every data point shown.</p>
+      <p><a href="/psat-percentiles/" style="color:var(--brand)">PSAT Percentiles 2026</a> — full PSAT percentile chart by grade and National Merit cutoffs.</p>
+    </section>
+    <p class="eeat-note" style="margin-top:28px;padding-top:14px;border-top:1px solid #e3e9f2;font-size:13px;color:#5b6b80;">Reviewed by <a href="/about/">SATCalcPro</a> &middot; Last reviewed: December 2026. <a href="/about/">Methodology and scoring sources</a> are published openly.</p>
 </main>
-<footer>
-  <div>© <span id="yr">2026</span> SAT Score Calculator. An independent estimating tool, not affiliated with College Board.</div>
-  <div style="margin-top:8px"><a href="/">Home</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/sitemap.xml">Sitemap</a></div>
-</footer>
+
+  <footer>
+    <div>© <span id="yr">2026</span> SAT Score Calculator. An independent estimating tool, not affiliated with College Board.</div>
+    <div style="margin-top:10px">
+      <a href="privacy/">Privacy</a><a href="sat-score-calculator-2026/">2026 SAT Guide</a><a href="college-board/">College Board Tables</a><a href="good-sat-score/">Good Score Guide</a><a href="sat-percentiles/">Percentiles</a><a href="average-sat-score/">Average Score</a><a href="https://github.com/GuoXiaoWeiY" rel="noopener" target="_blank">GitHub</a>
+    </div>
+    <div style="margin-top:8px"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/sat-score-predictor/">Score Predictor</a><a href="/psat-percentiles/">PSAT Percentiles</a></div>
+  </footer>
 </div>
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+
+<script>
+// ===== 估分逻辑：分段线性映射，正确率 -> 200-800。数值取自公开练习卷的分数区间近似。 =====
+var CURVE = [
+  [0.00,200],[0.10,270],[0.20,340],[0.30,410],[0.40,470],[0.50,530],
+  [0.60,590],[0.70,650],[0.80,710],[0.90,770],[1.00,800]
+];
+function clamp(n,lo,hi){return Math.min(hi,Math.max(lo,n));}
+function toScaled(correct,total){
+  var p = total>0 ? clamp(correct/total,0,1) : 0;
+  for(var i=1;i<CURVE.length;i++){
+    if(p<=CURVE[i][0]){
+      var x0=CURVE[i-1][0],y0=CURVE[i-1][1],x1=CURVE[i][0],y1=CURVE[i][1];
+      var v=y0+(y1-y0)*(p-x0)/(x1-x0);
+      return Math.round(v/10)*10; // SAT 分数为 10 的倍数
+    }
+  }
+  return 800;
+}
+// 最近一次算分结果，供复制成绩单使用
+var lastBreakdown=null;
+function applyPreset(rw1,rw2,m1,m2){
+  moduleEdited=false;
+  document.getElementById('rw1').value=rw1;
+  document.getElementById('rw2').value=rw2;
+  document.getElementById('m1').value=m1;
+  document.getElementById('m2').value=m2;
+  calculate();
+}
+function copyBreakdown(){
+  var msg=document.getElementById('copyMsg');
+  if(!lastBreakdown){msg.textContent='Calculate your score first.';return;}
+  var text=lastBreakdown;
+  var done=function(){msg.textContent='Copied — paste it into Reddit or Discord.';};
+  var fail=function(){msg.textContent='Copy blocked by browser — select the text manually.';};
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done).catch(function(){
+      var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy')?done():fail();}catch(e){fail();}document.body.removeChild(ta);
+    });
+  }else{
+    var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy')?done():fail();}catch(e){fail();}document.body.removeChild(ta);
+  }
+}
+function updateScoreInsights(totalScore) {
+  var insightEl = document.getElementById('score-band-insight');
+  var box = document.getElementById('dynamic-next-steps');
+  if (!insightEl || !box) return;
+  if (totalScore >= 1450) {
+    insightEl.textContent = 'Strong competitive range (' + totalScore + '/1600): You are likely routing into the Hard Module 2 on both sections. Small careless errors in the last 5–6 questions account for most point drops here.';
+  } else if (totalScore >= 1250) {
+    insightEl.textContent = 'Solid above-average range (' + totalScore + '/1600): Securing at least ~65–70% accuracy in Module 1 is critical to unlock the Hard Module 2 ceiling.';
+  } else if (totalScore >= 1000) {
+    insightEl.textContent = 'Core foundation range (' + totalScore + '/1600): Improving Module 1 accuracy by just 4–5 questions can unlock the harder second module and add 80–120+ points.';
+  } else {
+    insightEl.textContent = 'Building baseline (' + totalScore + '/1600): Focus first on Module 1 pacing and high-frequency grammar/algebra rules before worrying about harder Module 2 items.';
+  }
+  box.style.display = 'block';
+}
+// Module 1 路由提示：基于「Module 1 正确率约 75–80% 以上大概率进 Hard」的公开观察，
+// College Board 未公布固定门槛，故一律用 likely / usually / no hard cap 软措辞，绝不写死分数上限。
+function routeState(c1,total){
+  var p=c1/total;
+  if(p>=0.78) return {cls:'hard',txt:'Hard Module 2 likely unlocked'};
+  if(p<0.55)  return {cls:'easy',txt:'Likely Easy Module 2 — top scores here usually stop around 590–600'};
+  return {cls:'mid',txt:'Module 2 routing uncertain (borderline)'};
+}
+function updateRouting(rw1,m1){
+  var row=document.getElementById('routeRow');
+  if(!row) return;
+  var r=routeState(rw1,27), m=routeState(m1,22);
+  row.innerHTML='<span class="route-chip '+r.cls+'">RW · '+r.txt+'</span>'
+    +'<span class="route-chip '+m.cls+'">Math · '+m.txt+'</span>';
+}
+function updateBenchmark(rw,ma){
+  var el=document.getElementById('benchRow');
+  if(!el) return;
+  var rwHit=rw>=480, maHit=ma>=530;
+  el.innerHTML='<b>College Board college-readiness benchmarks:</b> '
+    +'Reading &amp; Writing 480 — you are <b class="'+(rwHit?'hit':'miss')+'">'+rw+' ('+(rwHit?'at/above':'below')+')</b>; '
+    +'Math 530 — you are <b class="'+(maHit?'hit':'miss')+'">'+ma+' ('+(maHit?'at/above':'below')+')</b>. '
+    +'<span style="color:var(--sub)">Both met means roughly a 75% chance of a C or higher in first-year college coursework. This is a readiness line, not an admissions cutoff.</span>';
+}
+function simulateWhatIf(){
+  var out=document.getElementById('whatifOut');
+  var rw1i=document.getElementById('rw1'), rw2i=document.getElementById('rw2');
+  var m1i=document.getElementById('m1'), m2i=document.getElementById('m2');
+  var rw1=clamp(parseInt(rw1i.value,10)||0,0,27);
+  var m1=clamp(parseInt(m1i.value,10)||0,0,22);
+  if(rw1>=27&&m1>=22){out.textContent='Module 1 is already perfect in both sections — nothing to improve here.';return;}
+  // 保存原始值，试算后还原，不改动用户已填的输入
+  var orig={rw1:rw1i.value,m1:m1i.value};
+  var nRW1=Math.min(27,rw1+3), nM1=Math.min(22,m1+3);
+  var rw2=clamp(parseInt(rw2i.value,10)||0,0,27);
+  var m2=clamp(parseInt(m2i.value,10)||0,0,22);
+  var baseRW=toScaled(rw1+rw2,54), baseM=toScaled(m1+m2,44);
+  var newRW=toScaled(nRW1+rw2,54), newM=toScaled(nM1+m2,44);
+  var dTotal=(newRW+newM)-(baseRW+baseM);
+  var rBefore=routeState(rw1,27), rAfter=routeState(nRW1,27);
+  var mBefore=routeState(m1,22), mAfter=routeState(nM1,22);
+  var routeNote=(rBefore.cls!==rAfter.cls||mBefore.cls!==mAfter.cls)
+    ? ' This could also change your Module 2 routing, which may add further upside beyond this estimate.'
+    : '';
+  out.innerHTML='<b>+3 correct in each Module 1</b> → roughly <b>'+dTotal+' points</b> more '
+    +'(RW '+baseRW+'→'+newRW+', Math '+baseM+'→'+newM+').'+routeNote
+    +' <span style="color:var(--sub)">Illustrative only — no official score is computed.</span>';
+  rw1i.value=orig.rw1; m1i.value=orig.m1;
+}
+function calculate(){
+  if(!document.getElementById('calcForm').reportValidity()) return; if(!scpStartFired){scpStartFired=true;gtag('event','calculator_start',{section:'sat_calculator'});}
+  document.getElementById('whatifOut').textContent='';
+  document.getElementById('copyMsg').textContent='';
+  var rw1=clamp(parseInt(document.getElementById('rw1').value,10)||0,0,27);
+  var rw2=clamp(parseInt(document.getElementById('rw2').value,10)||0,0,27);
+  var m1=clamp(parseInt(document.getElementById('m1').value,10)||0,0,22);
+  var m2=clamp(parseInt(document.getElementById('m2').value,10)||0,0,22);
+  var rw=toScaled(rw1+rw2,54);
+  var ma=toScaled(m1+m2,44);
+  document.getElementById('rwScore').textContent=rw;
+  document.getElementById('mScore').textContent=ma;
+  var total=rw+ma;
+  document.getElementById('totalScore').textContent=total;
+  updateScoreInsights(total);
+  document.getElementById('rangeNote').textContent='Estimate only. The band below is a measured table-to-table comparison — not a promise about your personal score.';
+  var rwLo=Math.max(200,rw-30), rwHi=Math.min(800,rw+30);
+  var maLo=Math.max(200,ma-40), maHi=Math.min(800,ma+40);
+  var tLo=Math.max(400,total-70), tHi=Math.min(1600,total+70);
+  document.getElementById('scoreBand').innerHTML='<b>Published-table comparison band:</b> RW '+rwLo+'–'+rwHi+' · Math '+maLo+'–'+maHi+' · total '+tLo+'–'+tHi+'.<br>These widths come from the largest differences we measured between published tables (RW 30, Math 40). This is not a confidence interval for your official score.';
+  updateRouting(rw1,m1);
+  updateBenchmark(rw,ma);
+  var rS=routeState(rw1,27), mS=routeState(m1,22);
+  var shortRoute=function(s){return s.cls==='hard'?'Hard M2 likely':s.cls==='easy'?'Easy M2 likely':'M2 routing ~';};
+  lastBreakdown='Digital SAT Estimate: '+total+' (RW '+rw+' / Math '+ma+')\n'
+    +'• RW: M1 '+rw1+'/27, M2 '+rw2+'/27 — '+shortRoute(rS)+'\n'
+    +'• Math: M1 '+m1+'/22, M2 '+m2+'/22 — '+shortRoute(mS)+'\n'
+    +'• Range: '+tLo+'–'+tHi+'\n'
+    +'satcalcpro.com';
+  document.getElementById('result').style.display='block';
+  // GA4: 算出结果并显示分数时上报一次（分数为估计值，非官方成绩）
+  gtag('event','calculator_complete');
+  if(moduleEdited && !editedResultRecorded){
+    editedResultRecorded=true;
+    gtag('event','calculator_edited_complete');
+  }
+}
+function planTarget(){
+  var t=clamp(parseInt(document.getElementById('targetScore').value,10)||1300,400,1600);
+  var best=null;
+  for(var p=0;p<=1.00001;p+=0.002){
+    var rw=toScaled(p*54,54), ma=toScaled(p*44,44), d=Math.abs(rw+ma-t);
+    if(!best||d<best.d) best={d:d,p:p,rw:rw,ma:ma};
+  }
+  var rwNeed=Math.round(best.p*54), maNeed=Math.round(best.p*44);
+  document.getElementById('targetOut').textContent='Rough target: '+best.rw+' RW / '+best.ma+' Math ≈ '+rwNeed+'/54 and '+maNeed+'/44 correct. Our conversion totals '+(best.rw+best.ma)+' near your '+t+' goal.';
+}
+// GA4: 首次填任意模块题数上报一次；仅事件名+固定 section，不收集题数/分数/身份
+var scpStartFired=false, moduleEdited=false, editedResultRecorded=false;
+['rw1','rw2','m1','m2'].forEach(function(id){
+  var el=document.getElementById(id);
+  if(el) el.addEventListener('input',function(){
+    moduleEdited=true;
+    document.getElementById('result').style.display='none';
+    if(!scpStartFired){scpStartFired=true;gtag('event','calculator_start',{section:'sat_calculator'});}
+  });
+});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
+
