@@ -29,7 +29,7 @@
   "name": "SAT Percentile Calculator & 2026 Score Chart (400–1600)",
   "url": "https://satcalcpro.com/sat-percentiles/",
   "description": "Enter a Digital SAT score to see its percentile among recent SAT takers and a nationally representative sample. Includes the full 400–1600 chart and section percentiles.",
-  "dateModified": "2026-12-14",
+  "dateModified": "2026-12-15",
   "isPartOf": {
     "@type": "WebSite",
     "name": "SAT Score Calculator",
@@ -61,7 +61,7 @@
       "name": "SATCalcPro",
       "url": "https://satcalcpro.com/about/"
     },
-    "dateModified": "2026-12-14"
+    "dateModified": "2026-12-15"
   },
   "image": [
     "https://satcalcpro.com/images/sat-percentile-chart.png"
@@ -158,7 +158,7 @@
     "name": "SATCalcPro",
     "url": "https://satcalcpro.com/about/"
   },
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-15"
 }
 </script>
 <style>
@@ -213,7 +213,7 @@
 <main>
   <h1>SAT Percentile Calculator: Find Your 2026 Score Ranking</h1>
   <p class="lede">Find the percentage of students who scored at or below your SAT score. Compare your total with recent SAT takers or check your Reading and Writing and Math scores separately.</p>
-  <p class="meta">Updated December 14, 2026 · Source: <a class="txt" href="https://research.collegeboard.org/reports/sat-suite/understanding-scores/sat">College Board SAT percentile tables</a></p>
+  <p class="meta">Updated December 15, 2026 · Source: <a class="txt" href="https://research.collegeboard.org/reports/sat-suite/understanding-scores/sat">College Board SAT percentile tables</a></p>
 
   <section class="card">
     <div id="lookup" hidden>
@@ -410,8 +410,13 @@
   <section id="sections">
     <h2>Section percentiles: Reading &amp; Writing vs Math</h2>
     <p>Your report shows two section scores, each on a 200–800 scale, and each has its own percentile. They are not interchangeable: a 600 in Math and a 600 in Reading &amp; Writing do not sit at the same place in the distribution.</p>
+    <div class="card" id="section-lookup" hidden>
+      <label for="section-score"><b>Look up a Reading and Writing or Math score</b></label>
+      <select id="section-score" style="font:inherit;padding:8px 14px;border:1px solid #8596b3;border-radius:8px;background:white;color:#142b55"></select>
+      <p id="section-ranking" role="status" aria-live="polite"></p>
+    </div>
     <div class="tablewrap">
-    <table class="example-table">
+    <table class="example-table" id="section-chart">
       <thead><tr><th>Section score</th><th>R&amp;W user group %ile</th><th>Math user group %ile</th><th>R&amp;W natl. rep. %ile</th><th>Math natl. rep. %ile</th></tr></thead>
       <tbody>
         <tr><td>800</td><td class="num">99+</td><td class="num">99+</td><td class="num">99+</td><td class="num">99+</td></tr>
@@ -478,6 +483,25 @@
       </tbody>
     </table>
     </div>
+    <script>
+      (() => {
+        const select = document.getElementById('section-score');
+        const rows = Array.from(document.querySelectorAll('#section-chart tbody tr'));
+        for (const row of rows) select.add(new Option(row.cells[0].textContent.trim()));
+        select.value = '600';
+        function showRank() {
+          const row = rows.find(item => item.cells[0].textContent.trim() === select.value);
+          const [, rwUser, mathUser, rwNational, mathNational] = Array.from(row.cells, cell => cell.textContent.trim());
+          document.getElementById('section-ranking').textContent = 'At ' + select.value + ': among SAT takers, Reading and Writing is at percentile ' + rwUser + ' and Math is at percentile ' + mathUser + '. In the nationally representative sample, Reading and Writing is ' + rwNational + ' and Math is ' + mathNational + '.';
+        }
+        showRank();
+        document.getElementById('section-lookup').hidden = false;
+        select.addEventListener('change', () => {
+          showRank();
+          if (typeof gtag === 'function') gtag('event', 'section_percentile_lookup');
+        });
+      })();
+    </script>
     <p>A 600 ranks at the 72nd percentile in Reading and Writing and the 75th in Math among SAT takers. If you scored 600 in each section, look up 1200 in the total table. Averaging the two section ranks would give you the wrong comparison.</p>
   </section>
 
