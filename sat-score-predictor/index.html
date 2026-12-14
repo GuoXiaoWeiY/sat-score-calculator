@@ -343,6 +343,12 @@
 function clamp(n,lo,hi){return Math.min(hi,Math.max(lo,n));}
 var predForm = document.getElementById('predForm');
 var scoreInput = document.getElementById('score');
+var predictionStarted = false;
+function trackPredictionStart(){
+  if(predictionStarted) return;
+  predictionStarted = true;
+  gtag('event','predictor_start',{section:'sat_score_predictor'});
+}
 function syncScoreRange(){
   var psat = document.getElementById('source').value === 'psat';
   scoreInput.min = psat ? '320' : '400';
@@ -352,12 +358,12 @@ window.addEventListener('pageshow', syncScoreRange);
 predForm.addEventListener('input', function(){
   syncScoreRange();
   document.getElementById('result').style.display = 'none';
+  trackPredictionStart();
 });
-scoreInput.addEventListener('input', function(){
-  gtag('event', 'predictor_start');
-}, {once:true});
+predForm.addEventListener('change', trackPredictionStart);
 var predictionRecorded = false;
 function predict(){
+  trackPredictionStart();
   var source=document.getElementById('source').value;
   var score=clamp(parseInt(document.getElementById('score').value,10)||0,320,1600);
   var weeks=clamp(parseInt(document.getElementById('weeks').value,10)||0,0,104);
