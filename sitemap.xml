@@ -39,13 +39,13 @@
   </url>
   <url>
     <loc>https://satcalcpro.com/good-sat-score/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://satcalcpro.com/images/good-sat-score-by-goal.png</image:loc>
+      <image:loc>https://satcalcpro.com/images/good-sat-score-by-goal-2026.svg</image:loc>
       <image:title>What is a good SAT score? Benchmarks by goal</image:title>
-      <image:caption>Target SAT score ranges by college goal: 1030-1100 to clear the national average, up to 1490+ for a top-20 national college, with national percentile for each.</image:caption>
+      <image:caption>Class of 2026 mean, median and illustrative college planning ranges.</image:caption>
     </image:image>
   </url>
   <url>
@@ -66,13 +66,13 @@
   </url>
   <url>
     <loc>https://satcalcpro.com/average-sat-score/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://satcalcpro.com/images/average-sat-score-by-year.png</image:loc>
-      <image:title>Average SAT score by graduating class 2020-2025</image:title>
-      <image:caption>Bar chart of national average SAT total scores by graduating class: 1051 in 2020, 1060 in 2021, 1050 in 2022, 1028 in 2023, 1024 in 2024, and 1029 in 2025.</image:caption>
+      <image:loc>https://satcalcpro.com/images/average-sat-score-by-year-2026.svg</image:loc>
+      <image:title>Average SAT score by graduating class 2020-2026</image:title>
+      <image:caption>SAT mean scores by graduating class from 2020 to 2026.</image:caption>
     </image:image>
   </url>
   <url>
