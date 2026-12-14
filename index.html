@@ -660,7 +660,7 @@ function simulateWhatIf(){
   rw1i.value=orig.rw1; m1i.value=orig.m1;
 }
 function calculate(){
-  if(!document.getElementById('calcForm').reportValidity()) return;
+  if(!document.getElementById('calcForm').reportValidity()) return; if(!scpStartFired){scpStartFired=true;gtag('event','calculator_start',{section:'sat_calculator'});}
   document.getElementById('whatifOut').textContent='';
   document.getElementById('copyMsg').textContent='';
   var rw1=clamp(parseInt(document.getElementById('rw1').value,10)||0,0,27);
