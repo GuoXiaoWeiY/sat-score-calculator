@@ -50,18 +50,13 @@
   </url>
   <url>
     <loc>https://satcalcpro.com/sat-percentiles/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://satcalcpro.com/images/sat-percentile-chart.png</image:loc>
       <image:title>SAT score to percentile chart 2026</image:title>
       <image:caption>Chart mapping SAT total scores from 400 to 1600 to user group and nationally representative percentiles; 1200 is the 75th percentile of test takers.</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://satcalcpro.com/images/sat-score-distribution.png</image:loc>
-      <image:title>SAT score distribution for the class of 2025</image:title>
-      <image:caption>Bar chart of the share of 2,004,965 SAT test takers in each total-score band, from 400-590 up to 1400-1600.</image:caption>
     </image:image>
   </url>
   <url>
