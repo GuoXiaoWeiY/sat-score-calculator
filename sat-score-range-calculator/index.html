@@ -229,7 +229,9 @@
 var CURVE=[[0,200],[.10,270],[.20,340],[.30,410],[.40,470],[.50,530],[.60,590],[.70,650],[.80,710],[.90,770],[1,800]];
 function clamp(n,lo,hi){return Math.min(hi,Math.max(lo,n));}
 function toScaled(c,t){var p=clamp(c/t,0,1);for(var i=1;i<CURVE.length;i++){if(p<=CURVE[i][0]){var a=CURVE[i-1],b=CURVE[i];return Math.round((a[1]+(b[1]-a[1])*(p-a[0])/(b[0]-a[0]))/10)*10;}}return 800;}
+var rangeCalcFired=false;
 function calcRange(){
+  if(!rangeCalcFired){rangeCalcFired=true;gtag('event','score_range_complete',{section:'score_range_calculator'});}
   var rw=toScaled(clamp(parseInt(document.getElementById('rw').value,10)||0,0,54),54);
   var ma=toScaled(clamp(parseInt(document.getElementById('ma').value,10)||0,0,44),44);
   var total=rw+ma;
