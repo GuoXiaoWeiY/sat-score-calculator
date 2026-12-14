@@ -201,7 +201,7 @@
   <p class="lede">Where could you land on the Digital SAT if you keep studying? Enter your current PSAT or practice-test score, how many weeks you have, and your weekly study hours to get a projected score range — free, instant, no signup.</p>
 
   <section class="card" aria-label="SAT score predictor tool">
-    <form id="predForm" onsubmit="return false;">
+    <form id="predForm" onsubmit="event.preventDefault(); predict();">
       <fieldset>
         <legend>1. Your current score</legend>
         <div class="mods">
@@ -214,7 +214,7 @@
           </div>
           <div>
             <label for="score">Your score</label>
-            <input type="number" id="score" min="320" max="1600" value="1100" inputmode="numeric">
+            <input type="number" id="score" min="400" max="1600" required placeholder="e.g. 1100" inputmode="numeric">
           </div>
         </div>
       </fieldset>
@@ -223,11 +223,11 @@
         <div class="mods">
           <div>
             <label for="weeks">Weeks until the test</label>
-            <input type="number" id="weeks" min="0" max="104" value="12" inputmode="numeric">
+            <input type="number" id="weeks" required min="0" max="104" value="12" inputmode="numeric">
           </div>
           <div>
             <label for="hours">Study hours per week</label>
-            <input type="number" id="hours" min="0" max="40" value="6" inputmode="numeric">
+            <input type="number" id="hours" required min="0" max="40" value="6" inputmode="numeric">
           </div>
         </div>
       </fieldset>
@@ -235,10 +235,10 @@
         <legend>3. Your goal (optional)</legend>
         <div>
           <label for="target">Target score</label>
-          <input type="number" id="target" min="400" max="1600" value="1300" inputmode="numeric">
+          <input type="number" id="target" min="400" max="1600" placeholder="e.g. 1300" inputmode="numeric">
         </div>
       </fieldset>
-      <button type="button" onclick="predict()">Predict My SAT Score</button>
+      <button type="submit">Predict My SAT Score</button>
     </form>
 
     <div class="result" id="result" role="status" aria-live="polite">
@@ -339,6 +339,22 @@
 </div>
 <script>
 function clamp(n,lo,hi){return Math.min(hi,Math.max(lo,n));}
+var predForm = document.getElementById('predForm');
+var scoreInput = document.getElementById('score');
+function syncScoreRange(){
+  var psat = document.getElementById('source').value === 'psat';
+  scoreInput.min = psat ? '320' : '400';
+  scoreInput.max = psat ? '1520' : '1600';
+}
+window.addEventListener('pageshow', syncScoreRange);
+predForm.addEventListener('input', function(){
+  syncScoreRange();
+  document.getElementById('result').style.display = 'none';
+});
+scoreInput.addEventListener('input', function(){
+  gtag('event', 'predictor_start');
+}, {once:true});
+var predictionRecorded = false;
 function predict(){
   var source=document.getElementById('source').value;
   var score=clamp(parseInt(document.getElementById('score').value,10)||0,320,1600);
@@ -380,6 +396,10 @@ function predict(){
     } else {v.textContent='Goal ' + target + ': within reach — keep a steady pace.';}
   } else {v.textContent='Add a target score to see how you stack up.';}
   document.getElementById('result').style.display='block';
+  if (!predictionRecorded) {
+    predictionRecorded = true;
+    gtag('event', 'predictor_complete');
+  }
 }
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
