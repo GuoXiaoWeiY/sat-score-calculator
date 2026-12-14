@@ -683,7 +683,7 @@ function calculate(){
     +'satcalcpro.com';
   document.getElementById('result').style.display='block';
   // GA4: 算出结果并显示分数时上报一次（分数为估计值，非官方成绩）
-  gtag('event','calculator_complete',{total_score:total,rw_score:rw,math_score:ma});
+  gtag('event','calculator_complete');
 }
 function planTarget(){
   var t=clamp(parseInt(document.getElementById('targetScore').value,10)||1300,400,1600);
