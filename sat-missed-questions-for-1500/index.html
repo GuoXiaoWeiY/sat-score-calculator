@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How Many Questions Can You Miss and Still Get a 1500 on the Digital SAT?</title>
-<meta name="description" content="A 1500 allows roughly 5–8 misses out of 90 scored questions; a 1400 about 11–14. See the full table, why adaptivity makes it inexact, and our measured estimator error (RW ~11.7, Math ~20).">
+<meta name="description" content="How many questions can you miss for a 1500? See why the count varies and use your SAT practice section scores to calculate the gap to 1500.">
 <link rel="canonical" href="https://satcalcpro.com/sat-missed-questions-for-1500/">
 <meta property="og:title" content="How Many Questions Can You Miss and Still Get a 1500?">
-<meta property="og:description" content="A 1500 allows roughly 5–8 misses out of 90; see the full table, why adaptivity makes it inexact, and our measured estimator error.">
+<meta property="og:description" content="How many questions can you miss for a 1500? See why the count varies and use your SAT practice section scores to calculate the gap to 1500.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://satcalcpro.com/sat-missed-questions-for-1500/">
 <meta name="robots" content="index,follow,max-snippet:-1">
@@ -20,23 +20,23 @@
       "@type": "Article",
       "headline": "How Many Questions Can You Miss and Still Get a 1500 on the Digital SAT?",
       "datePublished": "2026-12-09",
-      "dateModified": "2026-12-09",
+      "dateModified": "2026-12-14",
       "author": {"@type": "Organization", "name": "SATCalcPro", "url": "https://satcalcpro.com/about/"},
       "publisher": {"@type": "Organization", "name": "SATCalcPro", "url": "https://satcalcpro.com/about/"},
       "mainEntityOfPage": "https://satcalcpro.com/sat-missed-questions-for-1500/",
-      "description": "A 1500 allows roughly 5–8 misses out of 90 scored questions. Where those numbers come from, why adaptive routing makes them inexact, and our measured estimator error."
+      "description": "How many questions can you miss for a 1500? See why the count varies and use your SAT practice section scores to calculate the gap to 1500."
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type":"Question","name":"Can I get a 1500 with 10 wrong answers?","acceptedAnswer":{"@type":"Answer","text":"Usually not — about 5–8 misses is the realistic range for 1500, and which questions you miss matters as much as how many."}},
-        {"@type":"Question","name":"Does it matter if I miss questions in Module 1 or Module 2?","acceptedAnswer":{"@type":"Answer","text":"Yes. Module 1 affects which Module 2 you see, which changes your scoring ceiling."}},
+        {"@type":"Question","name":"Can I get a 1500 with 10 wrong answers?","acceptedAnswer":{"@type":"Answer","text":"The count alone cannot tell you. Check your practice section scores. For example, 730 plus 770 reaches 1500."}},
+        {"@type":"Question","name":"Does it matter if I miss questions in Module 1 or Module 2?","acceptedAnswer":{"@type":"Answer","text":"Yes. Module 1 affects which Module 2 you see, so the same number of mistakes can produce different results."}},
         {"@type":"Question","name":"Why do online calculators give different results?","acceptedAnswer":{"@type":"Answer","text":"They use different curves and most cannot account for the adaptive path. Ours publishes its exact method and measured error."}},
         {"@type":"Question","name":"Is this an official score?","acceptedAnswer":{"@type":"Answer","text":"No. SATCalcPro is an unofficial estimator for reference only. Only College Board issues official SAT scores."}}
       ],
       "author": {"@type": "Organization", "name": "SATCalcPro", "url": "https://satcalcpro.com/about/"},
       "publisher": {"@type": "Organization", "name": "SATCalcPro", "url": "https://satcalcpro.com/about/"},
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-14"
     },
     {
       "@type": "BreadcrumbList",
@@ -46,7 +46,7 @@
       ],
       "author": {"@type": "Organization", "name": "SATCalcPro", "url": "https://satcalcpro.com/about/"},
       "publisher": {"@type": "Organization", "name": "SATCalcPro", "url": "https://satcalcpro.com/about/"},
-      "dateModified": "2026-12-09"
+      "dateModified": "2026-12-14"
     }
   ]
 }
@@ -91,37 +91,23 @@
 <div class="wrap">
 <main>
   <h1>How Many Questions Can You Miss and Still Get a 1500?</h1>
-  <p class="lede">It's one of the first questions every SAT student asks. The short answer is a range, not a number: roughly 5 to 8 missed questions out of the 90 scored ones for a 1500, and about 11 to 14 for a 1400. Here's where those numbers come from — and why they can't be exact.</p>
-
-  <div class="callout">
-    <b>Read this first.</b> SATCalcPro is an unofficial practice-score estimator for reference only, not an official College Board score. The miss counts below are estimates derived from published College Board practice-test scoring guides, not measurements we made ourselves. Our own measured contribution is the estimator error quoted later on this page.
-  </div>
-
-  <div class="stats">
-    <div class="stat"><div class="n">5–8</div><div class="l">approximate misses for a 1500 (of 90 scored)</div></div>
-    <div class="stat"><div class="n">11–14</div><div class="l">approximate misses for a 1400 (of 90 scored)</div></div>
-    <div class="stat"><div class="n">11.7 / 20</div><div class="l">our RW / Math mean absolute error (points)</div></div>
-    <div class="stat"><div class="n">90</div><div class="l">scored questions (50 RW + 40 Math)</div></div>
-  </div>
-
+  <p class="lede">There is no fixed number of questions you can miss and still score 1500. Even if you know you missed six, you need your section scores to see how close you are.</p>
   <section class="card">
-    <h2>How many you can miss at each score</h2>
-    <p>The Digital SAT has 98 questions, but 2 in each section are unscored pretests that look identical during the test — so 90 count. These estimates use the middle of each section's score range in published College Board practice-test scoring guides (tests 4–11) and an even split between sections (750 + 750 for a 1500). Checked against published guides; source data is public. Treat them as ballpark figures.</p>
-    <table>
-      <thead><tr><th>Target score</th><th>Approx. misses RW (of 50)</th><th>Approx. misses Math (of 40)</th><th>Total (of 90)</th></tr></thead>
-      <tbody>
-        <tr class="primary"><td>1500</td><td>2–4</td><td>2–4</td><td>5–8</td></tr>
-        <tr><td>1400</td><td>5–8</td><td>4–6</td><td>11–14</td></tr>
-        <tr><td>1300</td><td>9–12</td><td>7–8</td><td>16–20</td></tr>
-        <tr><td>1200</td><td>13–17</td><td>10–11</td><td>23–27</td></tr>
-      </tbody>
-    </table>
-    <p class="note">Source: College Board digital SAT practice-test scoring guides, using the midpoint of the raw-to-scaled ranges. The 1400 row is included as a useful comparison for students targeting 1500. Adaptive routing and question difficulty mean the real cutoff varies by form. These are published-guide estimates, not measurements made by this site.</p>
+    <h2>What does a 1500 look like by section?</h2>
+    <p>Subtract one section score from 1500 to find the other score you need. Either section can go first.</p>
+    <table><thead><tr><th>Reading and Writing</th><th>Math needed</th></tr></thead><tbody>
+      <tr><td>700</td><td>800</td></tr>
+      <tr><td>730</td><td>770</td></tr>
+      <tr><td>750</td><td>750</td></tr>
+      <tr><td>780</td><td>720</td></tr>
+      <tr><td>800</td><td>700</td></tr>
+    </tbody></table>
+    <p>If you scored 690 in Reading and Writing, even an 800 in Math puts you at 1490. You need at least 10 more points in Reading and Writing.</p>
+    <p>For a 730 and a 740, the gap is 30 points. Try 750 and 750, or keep Reading and Writing at 730 and aim for 770 in Math. Compare your options in the <a href="/sat-target-score-calculator/">target score calculator</a>.</p>
   </section>
-
   <section class="card">
-    <h2>Why there isn't a single exact number</h2>
-    <p>Two things break the simple "count your misses" model. First, the test is adaptive: your Module 1 determines whether you get a harder or easier Module 2, and each path has a different scoring ceiling. Students who hit the <a href="/sat-module-2-hard/">hard Module 2</a> are, by definition, the higher-performing half. Second, scoring weights question difficulty — missing an easy question can cost more than missing a hard one. So the same number of misses can produce different scores for different students.</p>
+    <h2>Why can six mistakes lead to different scores?</h2>
+    <p>Your first module affects which <a href="/sat-module-2-hard/">second module</a> you receive in that section. The difficulty of the questions you answer correctly and incorrectly also matters. As <a href="https://satsuite.collegeboard.org/sat/scores/understanding-scores/how-scores-are-calculated">College Board explains</a>, two students with the same number correct can earn different scores.</p>
   </section>
 
   <section class="card">
@@ -131,13 +117,13 @@
 
   <section class="card">
     <h2>Turning a target into a plan</h2>
-    <p>If you're aiming for 1500, the table says you can afford very few errors — and the ones you can't afford are usually the easy ones. Use the <a href="/raw-score-conversion-chart-2026/">2026 raw score conversion chart</a> to see the RW (54) and Math (44) tables, or the <a href="/sat-score-range-calculator/">SAT score range calculator</a> to get a band instead of a single number. To estimate from your own practice test, enter your correct-answer counts in our <a href="/">calculator</a>. Only College Board issues official scores; use these tools for study planning.</p>
+    <p>Review missed questions by skill and check whether you repeat the same mistake on your next timed test. Use the <a href="/raw-score-conversion-chart-2026/">2026 raw score conversion chart</a> to see the RW (54) and Math (44) tables, or the <a href="/sat-score-range-calculator/">SAT score range calculator</a> to get a band instead of a single number. To estimate from your own practice test, enter your correct-answer counts in our <a href="/">calculator</a>. Only College Board issues official scores; use these tools for study planning.</p>
   </section>
 
   <section class="card faq">
     <h2>Frequently asked questions</h2>
-    <details open><summary>Can I get a 1500 with 10 wrong answers?</summary><p>Usually not — about 5–8 misses is the realistic range for 1500, and which questions you miss matters as much as how many.</p></details>
-    <details><summary>Does it matter if I miss questions in Module 1 or Module 2?</summary><p>Yes. Module 1 affects which Module 2 you see, which changes your scoring ceiling. See our <a href="/sat-module-2-hard/">hard Module 2 guide</a>.</p></details>
+    <details open><summary>Can I get a 1500 with 10 wrong answers?</summary><p>The count alone cannot tell you. Check your practice section scores. For example, 730 plus 770 reaches 1500.</p></details>
+    <details><summary>Does it matter if I miss questions in Module 1 or Module 2?</summary><p>Yes. Module 1 affects which Module 2 you see, so the same number of mistakes can produce different results. See our <a href="/sat-module-2-hard/">hard Module 2 guide</a>.</p></details>
     <details><summary>Why do online calculators give different results?</summary><p>They use different curves and most can't account for the adaptive path. Ours publishes its exact method and measured error.</p></details>
     <details><summary>Is this an official score?</summary><p>No. SATCalcPro is an unofficial estimator for reference only. Only College Board issues official SAT scores.</p></details>
   </section>
