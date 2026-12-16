@@ -230,6 +230,7 @@
 <main>
   <h1>SAT Practice Test Scores: Find Bluebook Results and Track Your Progress</h1>
   <p class="lede">Finished a Bluebook test? <a href="https://mypractice.collegeboard.org/login">View your scores in College Board’s My Practice</a>. Enter both section scores and an optional target total to track your progress in this browser.</p>
+  <p><a class="btn" href="#practice-tracker" style="display:inline-block;text-decoration:none">Go to score tracker</a></p>
 
   <section aria-labelledby="find-practice-scores">
     <h2 id="find-practice-scores">How to See Your Bluebook Practice Test Scores</h2>
@@ -243,7 +244,7 @@
 
   <div class="callout"><p><b>Which tool do I need?</b> Use the <a href="/">SAT score calculator</a> to turn answers you already got right into a scaled score. Use this page to interpret scores you have <i>already earned</i> across several tests. Use the <a href="/sat-score-predictor/">SAT score predictor</a> to project where you could land on test day. They answer three different questions.</p></div>
 
-  <section class="card" aria-label="SAT practice test score tracker">
+  <section class="card" id="practice-tracker" aria-label="SAT practice test score tracker">
     <h2 style="margin-top:0">Practice Score Tracker</h2>
     <p class="note" style="margin-top:0">Enter the section scores reported by your practice test — not raw correct counts. Add a target total to see your gap and goal line. Data stays in this browser only.</p>
     <form id="practiceForm" onsubmit="event.preventDefault(); addTest();">
