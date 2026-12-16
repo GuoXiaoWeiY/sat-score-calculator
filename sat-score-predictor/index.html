@@ -382,12 +382,9 @@ function predict(){
 
   var v=document.getElementById('verdict');
   if(target>=400){
-    if(target<=lo){v.textContent='Goal ' + target + ': on track — your projection is above it.';}
-    else if(target>hi){
-      var gap=target-hi;
-      var extraHrs=Math.round(gap/Math.max(0.5,perHour));
-      v.textContent='Goal ' + target + ': about ' + extraHrs + ' more study hours needed.';
-    } else {v.textContent='Goal ' + target + ': within reach — keep a steady pace.';}
+    if(target<=lo){v.textContent='Goal ' + target + ' is below this illustrative range. This scenario’s estimate is at or above it.';}
+    else if(target>hi){v.textContent='Goal ' + target + ' is above this illustrative range. Adjust the study-time scenario and compare it with your practice-test trend. This model cannot estimate the extra hours needed.';}
+    else {v.textContent='Goal ' + target + ' falls within this illustrative range. The range is unvalidated, so compare it with your practice-test trend.';}
   } else {v.textContent='Add a target score to see how you stack up.';}
   document.getElementById('result').style.display='block';
   if (!predictionRecorded) {
