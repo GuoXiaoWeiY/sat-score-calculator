@@ -32,8 +32,12 @@ header.site .wrap{display:flex;align-items:center;justify-content:space-between;
 .site-nav a:hover{color:var(--brand);background:var(--brand-soft);text-decoration:none}
 .site-nav a.cta-nav{background:var(--brand);color:#fff;padding:8px 15px}
 .site-nav a.cta-nav:hover{background:var(--brand-d);color:#fff}
-@media(max-width:720px){header.site .wrap{min-height:auto;padding-top:10px;padding-bottom:10px}
-  .site-nav{gap:2px}.site-nav a{padding:6px 9px;font-size:13px}}
+@media(max-width:720px){
+  header.site .wrap{min-height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:nowrap;gap:12px}
+  .brand{flex:0 0 auto;font-size:16px}
+  .site-nav{flex:1 1 auto;min-width:0;gap:2px;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;white-space:nowrap;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+  .site-nav a{flex:0 0 auto;padding:6px 9px;font-size:13px}
+}
 
 /* ===== typography ===== */
 h1{font-size:2.5rem;line-height:1.12;letter-spacing:-.035em;font-weight:800;margin:40px 0 12px}
