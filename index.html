@@ -93,7 +93,7 @@
           "name": "Is this SAT score calculator accurate?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is an estimate, not an official score. Official scaled scores come from College Board's equating process and can vary slightly between test forms. Our calculator uses the score ranges from publicly available official practice tests, so it is close enough to guide your study decisions. Only College Board can issue an official score."
+            "text": "The calculator uses a fixed conversion curve for a rough estimate. We compared its output with published third-party tables. Those comparisons do not establish an error margin for an individual score. Only College Board can issue an official SAT score."
           }
         },
         {
@@ -370,7 +370,7 @@
       <p>Want to know exactly what happens when you press calculate? Here is the full method, in plain language.</p>
       <ol>
         <li><strong>Add your correct answers in each section.</strong> Reading &amp; Writing has two modules of 27 questions each (54 total); Math has two modules of 22 questions each (44 total). Some questions may be unscored pretest items and are not identified to students, so enter the total number you answered correctly in each module — the tool uses that count as an approximation.</li>
-        <li><strong>Convert each raw total to the 200–800 scale.</strong> We map your number of correct answers to a scaled section score using a score-conversion table drawn from publicly available official digital SAT practice tests, with linear interpolation between points.</li>
+        <li><strong>Convert each raw total to the 200–800 scale.</strong> We divide correct answers by the total for that section and interpolate between points on a fixed curve. Our <a href="/accuracy-report/">comparison report</a> shows how this curve compares with published third-party tables.</li>
         <li><strong>Add the two section scores.</strong> Reading &amp; Writing + Math = your estimated total out of 1600, rounded to the nearest 10.</li>
       </ol>
       <p><strong>What this model does and does not account for:</strong> it uses the number of correct answers across both modules. It does not simulate the digital SAT's module-level adaptive routing (where your Module 1 performance decides whether you get the easier or harder Module 2), and it cannot account for the difficulty of the specific questions you saw. Because of this, treat the result as a close approximation, not an exact score.</p>
