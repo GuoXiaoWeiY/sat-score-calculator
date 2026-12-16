@@ -266,6 +266,7 @@
     <button class="btn" type="submit">Add practice test</button>
     <button class="btn ghost" type="button" onclick="clearTests()">Clear all</button>
     </form>
+    <div id="practice-save-status" role="status"></div>
 
     <div class="stats" id="stats" style="display:none">
       <div class="stat"><b id="sLatest">—</b><span>Latest total</span></div>
@@ -374,6 +375,7 @@
     var condition=document.getElementById('tCondition').value||'';
     var a=load();a.push({d:d,rw:rw,m:m,total:rw+m,name:name,condition:condition});
     if (!save(a)) return;
+    document.getElementById('practice-save-status').textContent='Practice score saved on this device.';
     rememberGoal();
     render(goal);
     document.getElementById('tRW').value='';
@@ -433,6 +435,9 @@
   }
 
   document.getElementById('tDate').value=localDate(new Date());
+  document.getElementById('practiceForm').addEventListener('input',function(){
+    document.getElementById('practice-save-status').textContent='';
+  });
   ['tDate','tRW','tMath','tGoal','tName','tCondition'].forEach(function(id){
     var input=document.getElementById(id);
     input.addEventListener('input',trackPracticeStart);
