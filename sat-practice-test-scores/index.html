@@ -349,6 +349,9 @@
     try{if(goalInput.value) localStorage.setItem(GOAL_KEY,goalInput.value);else localStorage.removeItem(GOAL_KEY);}catch(e){}
   }
   function clamp(n,lo,hi){return Math.min(hi,Math.max(lo,n));}
+  function localDate(d){
+    return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  }
   function load(){try{var v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v.sort(function(a,b){return a.d.localeCompare(b.d);}):[];}catch(e){return [];}}
   function save(a){try{localStorage.setItem(KEY,JSON.stringify(a));return true;}catch(e){alert("Could not save changes. Check browser storage settings.");return false;}}
   var practiceStartFired=false;
@@ -363,7 +366,7 @@
     for (var id of ['tRW','tMath','tGoal']) {
       if (!document.getElementById(id).reportValidity()) return;
     }
-    var d=document.getElementById('tDate').value||new Date().toISOString().slice(0,10);
+    var d=document.getElementById('tDate').value||localDate(new Date());
     var rw=clamp(parseInt(document.getElementById('tRW').value,10)||0,200,800);
     var m=clamp(parseInt(document.getElementById('tMath').value,10)||0,200,800);
     var goal=currentGoal();
@@ -429,7 +432,7 @@
     document.getElementById('chart').innerHTML=svg;
   }
 
-  document.getElementById('tDate').value=new Date().toISOString().slice(0,10);
+  document.getElementById('tDate').value=localDate(new Date());
   ['tDate','tRW','tMath','tGoal','tName','tCondition'].forEach(function(id){
     var input=document.getElementById(id);
     input.addEventListener('input',trackPracticeStart);
