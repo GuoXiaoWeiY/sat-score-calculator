@@ -340,7 +340,7 @@
           </li>
           <li>
             <strong>Tracking your practice over time?</strong> Log this attempt in the
-            <a href="/sat-practice-test-scores/">SAT Practice Test Score Tracker</a>
+            <a id="result-practice-tracker" href="/sat-practice-test-scores/#practice-tracker">SAT Practice Test Score Tracker</a>
             to compare future section scores against your target.
           </li>
         </ul>
@@ -722,6 +722,9 @@ var scpStartFired=false, moduleEdited=false, editedResultRecorded=false;
     document.getElementById('result').style.display='none';
     if(!scpStartFired){scpStartFired=true;gtag('event','calculator_start',{section:'sat_calculator'});}
   });
+});
+document.getElementById('result-practice-tracker').addEventListener('click',function(){
+  if(typeof gtag==='function') gtag('event','calculator_tracker_click');
 });
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
