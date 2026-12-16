@@ -222,8 +222,8 @@
       <p id="ranking" role="status"></p>
     </div>
     <p>Among SAT takers, 1200 ranks at the 75th percentile, 1300 at the 85th, 1400 at the 93rd and 1500 at the 97th.</p>
-    <a class="cta" href="https://satcalcpro.com/">Estimate your score with the free calculator →</a>
-    <p class="next-step">Already have a practice score? <a href="/sat-practice-test-scores/">Track it across tests</a>.</p>
+    <a class="cta" id="percentile-calculator-cta" href="https://satcalcpro.com/">Estimate your score with the free calculator →</a>
+    <p class="next-step">Already have a practice score? <a id="percentile-tracker-cta" href="/sat-practice-test-scores/">Track it across tests</a>.</p>
   </section>
 
   <nav class="toc">
@@ -570,6 +570,12 @@
     <div style="margin-top:8px"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/college-board/">College Board Tables</a><a href="/sat-score-predictor/">Score Predictor</a><a href="/psat-percentiles/">PSAT Percentiles</a></div>
   </footer>
 </div>
-<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+[['percentile-calculator-cta','percentile_calculator_click'],['percentile-tracker-cta','percentile_tracker_click']].forEach(function(item){
+  var link=document.getElementById(item[0]);
+  if(link) link.addEventListener('click',function(){if(typeof gtag==='function') gtag('event',item[1]);});
+});
+</script>
 </body>
 </html>
