@@ -23,6 +23,7 @@ A free, no-signup Digital SAT score calculator. Enter the number of correct answ
 | Page | What's on it |
 |---|---|
 | [Home / calculator](https://satcalcpro.com/) | The calculator itself, plus how scoring works |
+| [SAT practice test tracker](https://satcalcpro.com/sat-practice-test-scores/?utm_source=github&utm_medium=referral&utm_campaign=readme) | Find Bluebook results and track section scores over time in your browser |
 | [SAT Score Calculator 2026](https://satcalcpro.com/sat-score-calculator-2026/) | 2026-specific scoring notes and estimator |
 | [College Board score tables](https://satcalcpro.com/college-board/) | How the official conversion tables are built |
 | [What is a good SAT score?](https://satcalcpro.com/good-sat-score/) | Benchmarks by college selectivity |
