@@ -344,6 +344,16 @@
 (function(){
   var KEY='satPracticeScores_v1', GOAL_KEY='satPracticeGoal_v1';
   var goalInput=document.getElementById('tGoal');
+  try{
+    var prefillRaw=sessionStorage.getItem('satPracticePrefill_v1');
+    sessionStorage.removeItem('satPracticePrefill_v1');
+    var prefill=JSON.parse(prefillRaw||'null');
+    if(prefill && [prefill.rw,prefill.math].every(function(score){return Number.isInteger(score)&&score>=200&&score<=800&&score%10===0;})){
+      document.getElementById('tRW').value=prefill.rw;
+      document.getElementById('tMath').value=prefill.math;
+      document.getElementById('practice-save-status').textContent='Estimated section scores filled in. Review them, then save if you want to track this attempt.';
+    }
+  }catch(e){}
   function currentGoal(){return !goalInput.validity || goalInput.validity.valid ? (Number(goalInput.value)||0) : 0;}
   function rememberGoal(){
     if(goalInput.validity && !goalInput.validity.valid) return;

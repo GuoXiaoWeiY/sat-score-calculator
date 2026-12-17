@@ -724,6 +724,12 @@ var scpStartFired=false, moduleEdited=false, editedResultRecorded=false;
   });
 });
 document.getElementById('result-practice-tracker').addEventListener('click',function(){
+  try{
+    sessionStorage.setItem('satPracticePrefill_v1',JSON.stringify({
+      rw:Number(document.getElementById('rwScore').textContent),
+      math:Number(document.getElementById('mScore').textContent)
+    }));
+  }catch(e){}
   if(typeof gtag==='function') gtag('event','calculator_tracker_click');
 });
 document.getElementById('yr').textContent=new Date().getFullYear();
