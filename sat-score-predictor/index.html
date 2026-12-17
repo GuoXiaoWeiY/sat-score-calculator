@@ -247,7 +247,7 @@
       <div class="rng">Illustrative planning range: <b id="predLo">0</b> – <b id="predHi">0</b></div>
       <div class="verdict" id="verdict"></div>
       <p class="note">Planning estimate only. Only College Board can issue an official score. <a href="#how" style="color:var(--brand)">See how this is calculated.</a></p>
-      <p class="note">After your next timed practice test, <a href="/sat-practice-test-scores/#practice-tracker" style="color:var(--brand)">log your actual practice scores</a> to see how close you are to your goal.</p>
+      <p class="note">After your next timed practice test, <a id="predictor-tracker-cta" href="/sat-practice-test-scores/#practice-tracker" style="color:var(--brand)">log your actual practice scores</a> to see how close you are to your goal.</p>
     </div>
   </section>
 
@@ -394,6 +394,20 @@ function predict(){
   }
 }
 document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+<script>
+document.getElementById('predictor-tracker-cta').addEventListener('click',function(event){
+  if(typeof gtag!=='function') return;
+  if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey){
+    gtag('event','predictor_tracker_click');
+    return;
+  }
+  event.preventDefault();
+  var href=this.href,navigated=false;
+  var navigate=function(){if(navigated)return;navigated=true;window.location.href=href;};
+  window.setTimeout(navigate,900);
+  gtag('event','predictor_tracker_click',{event_callback:navigate,event_timeout:700});
+});
 </script>
 </body>
 </html>
