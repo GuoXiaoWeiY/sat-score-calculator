@@ -723,14 +723,23 @@ var scpStartFired=false, moduleEdited=false, editedResultRecorded=false;
     if(!scpStartFired){scpStartFired=true;gtag('event','calculator_start',{section:'sat_calculator'});}
   });
 });
-document.getElementById('result-practice-tracker').addEventListener('click',function(){
+document.getElementById('result-practice-tracker').addEventListener('click',function(event){
   try{
     sessionStorage.setItem('satPracticePrefill_v1',JSON.stringify({
       rw:Number(document.getElementById('rwScore').textContent),
       math:Number(document.getElementById('mScore').textContent)
     }));
   }catch(e){}
-  if(typeof gtag==='function') gtag('event','calculator_tracker_click');
+  if(typeof gtag!=='function') return;
+  if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey){
+    gtag('event','calculator_tracker_click');
+    return;
+  }
+  event.preventDefault();
+  var href=this.href, navigated=false;
+  var navigate=function(){if(navigated)return;navigated=true;window.location.href=href;};
+  gtag('event','calculator_tracker_click',{event_callback:navigate,event_timeout:700});
+  window.setTimeout(navigate,900);
 });
 document.getElementById('yr').textContent=new Date().getFullYear();
 </script>
